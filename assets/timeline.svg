@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Journey: 2024 → NOW Event Coordinator, BIHER · CSE department; 2025 → NOW Google Student Ambassador, Google Developer Program · GID 3150; 2025 → NOW Campus Ambassador, HCLTech; 2026 Lead Builder &amp; Presenter, Genesis Hackathon · 2nd Overall + Domain 1st; 2026 ML &amp; Backend Engineer, ISRO BAH · Team SatBridge" fill="none">
+<title>Journey: 2024 → NOW Event Coordinator, BIHER · CSE department; 2025 → NOW Google Student Ambassador, Google Developer Program · GID 3150; 2025 → NOW Campus Ambassador, HCLTech; 2026 Lead Builder &amp; Presenter, Genesis Hackathon · 2nd Overall + Domain 1st; 2026 ML &amp; Backend Engineer, ISRO BAH · Team SatBridge</title>
+<style>
+.sans{font-family:'Segoe UI','SF Pro Display',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Inter,Arial,sans-serif}
+.serif{font-family:'Playfair Display','Didot','Bodoni 72','Bodoni MT',Georgia,'Times New Roman',serif}
+.mono{font-family:'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'Courier New',monospace}
+.fu{opacity:0;animation:fu 1s cubic-bezier(.2,.8,.2,1) forwards}
+.fi{opacity:0;animation:fi 1.2s ease forwards}
+@keyframes fu{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fi{from{opacity:0}to{opacity:1}}
+@keyframes draw{to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.fu,.fi{opacity:1}}
+</style>
+
+<defs>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#FFF1C9"/>
+  <stop offset=".38" stop-color="#F2C46D"/>
+  <stop offset=".72" stop-color="#C8922E"/>
+  <stop offset="1" stop-color="#FFE3A3"/>
+</linearGradient>
+<linearGradient id="goldH" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#C8922E"/>
+  <stop offset=".5" stop-color="#FFF1C9"/>
+  <stop offset="1" stop-color="#C8922E"/>
+</linearGradient>
+<linearGradient id="holo" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#22E4FF"/>
+  <stop offset=".35" stop-color="#9B5CFF"/>
+  <stop offset=".7" stop-color="#FF3D9A"/>
+  <stop offset="1" stop-color="#F2C46D"/>
+</linearGradient>
+<clipPath id="tf"><path d="M25,1 H1175 A24,24 0 0 1 1199,25 V335 A24,24 0 0 1 1175,359 H25 A24,24 0 0 1 1,335 V25 A24,24 0 0 1 25,1 Z"/></clipPath>
+<filter id="tb" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="40"/></filter>
+<radialGradient id="tp"><stop offset="0" stop-color="#fff"/><stop offset=".4" stop-color="#FFF1C9"/><stop offset="1" stop-color="#F2C46D" stop-opacity="0"/></radialGradient>
+</defs>
+<g clip-path="url(#tf)">
+  <rect width="1200" height="360" fill="#0B0B10"/>
+  <g filter="url(#tb)"><ellipse cx="300" cy="180" rx="260" ry="60" fill="#C8922E" opacity=".22"/><ellipse cx="900" cy="180" rx="260" ry="60" fill="#9B5CFF" opacity=".22"/></g>
+  <g opacity="0"><path d="M432.7,296.59999999999997 Q433.168,298.73199999999997 435.3,299.2 Q433.168,299.668 432.7,301.8 Q432.23199999999997,299.668 430.09999999999997,299.2 Q432.23199999999997,298.73199999999997 432.7,296.59999999999997 Z" fill="#F2C46D"/><animate attributeName="opacity" values="0;1;0" dur="2.95s" begin="1.97s" repeatCount="indefinite"/></g><g opacity="0"><path d="M855.9,131.4 Q856.4399999999999,133.86 858.9,134.4 Q856.4399999999999,134.94 855.9,137.4 Q855.36,134.94 852.9,134.4 Q855.36,133.86 855.9,131.4 Z" fill="#FFF1C9"/><animate attributeName="opacity" values="0;1;0" dur="3.43s" begin="3.84s" repeatCount="indefinite"/></g><g opacity="0"><path d="M961.1,112 Q961.784,115.116 964.9,115.8 Q961.784,116.484 961.1,119.6 Q960.416,116.484 957.3000000000001,115.8 Q960.416,115.116 961.1,112 Z" fill="#F2C46D"/><animate attributeName="opacity" values="0;1;0" dur="5.17s" begin="2.94s" repeatCount="indefinite"/></g><g opacity="0"><path d="M766.9,248.9 Q767.53,251.77 770.4,252.4 Q767.53,253.03 766.9,255.9 Q766.27,253.03 763.4,252.4 Q766.27,251.77 766.9,248.9 Z" fill="#FFF1C9"/><animate attributeName="opacity" values="0;1;0" dur="4.05s" begin="2.32s" repeatCount="indefinite"/></g><g opacity="0"><path d="M350.2,166.5 Q351.20799999999997,171.09199999999998 355.8,172.1 Q351.20799999999997,173.108 350.2,177.7 Q349.192,173.108 344.59999999999997,172.1 Q349.192,171.09199999999998 350.2,166.5 Z" fill="#ffffff"/><animate attributeName="opacity" values="0;1;0" dur="5.11s" begin="0.44s" repeatCount="indefinite"/></g><g opacity="0"><path d="M317.1,145.1 Q317.928,148.87199999999999 321.70000000000005,149.7 Q317.928,150.528 317.1,154.29999999999998 Q316.27200000000005,150.528 312.5,149.7 Q316.27200000000005,148.87199999999999 317.1,145.1 Z" fill="#ffffff"/><animate attributeName="opacity" values="0;1;0" dur="2.90s" begin="2.83s" repeatCount="indefinite"/></g><g opacity="0"><path d="M409.8,318.7 Q410.664,322.636 414.6,323.5 Q410.664,324.364 409.8,328.3 Q408.93600000000004,324.364 405,323.5 Q408.93600000000004,322.636 409.8,318.7 Z" fill="#ffffff"/><animate attributeName="opacity" values="0;1;0" dur="3.91s" begin="1.59s" repeatCount="indefinite"/></g><g opacity="0"><path d="M1139.9,244.9 Q1140.728,248.672 1144.5,249.5 Q1140.728,250.328 1139.9,254.1 Q1139.0720000000001,250.328 1135.3000000000002,249.5 Q1139.0720000000001,248.672 1139.9,244.9 Z" fill="#ffffff"/><animate attributeName="opacity" values="0;1;0" dur="3.02s" begin="1.85s" repeatCount="indefinite"/></g><g opacity="0"><path d="M926.9,194.6 Q927.674,198.126 931.1999999999999,198.9 Q927.674,199.674 926.9,203.20000000000002 Q926.126,199.674 922.6,198.9 Q926.126,198.126 926.9,194.6 Z" fill="#F2C46D"/><animate attributeName="opacity" values="0;1;0" dur="2.63s" begin="1.73s" repeatCount="indefinite"/></g><g opacity="0"><path d="M1068.6,153.60000000000002 Q1069.176,156.22400000000002 1071.8,156.8 Q1069.176,157.376 1068.6,160 Q1068.024,157.376 1065.3999999999999,156.8 Q1068.024,156.22400000000002 1068.6,153.60000000000002 Z" fill="#ffffff"/><animate attributeName="opacity" values="0;1;0" dur="3.82s" begin="3.64s" repeatCount="indefinite"/></g>
+</g>
+<path d="M25,1 H1175 A24,24 0 0 1 1199,25 V335 A24,24 0 0 1 1175,359 H25 A24,24 0 0 1 1,335 V25 A24,24 0 0 1 25,1 Z" stroke="url(#goldH)" stroke-opacity=".35" stroke-width="1.4"/>
+<line x1="70" y1="182" x2="1130" y2="182" stroke="#fff" stroke-opacity=".08" stroke-width="3"/>
+<line x1="70" y1="182" x2="1130" y2="182" stroke="url(#goldH)" stroke-width="3" stroke-linecap="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100" style="animation:draw 2.4s .3s cubic-bezier(.6,0,.2,1) forwards"/>
+<ellipse cy="182" rx="40" ry="5" fill="url(#tp)"><animate attributeName="cx" values="70;1130" dur="4s" begin="2.7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.08;.9;1" dur="4s" begin="2.7s" repeatCount="indefinite"/></ellipse>
+
+<g class="fu" style="animation-delay:0.6s">
+  <line x1="130" y1="146" x2="130" y2="164" stroke="#F2C46D" stroke-opacity=".5" stroke-dasharray="2 4"/>
+  <circle cx="130" cy="182" r="15" fill="#0B0B10" stroke="#F2C46D" stroke-width="2"/>
+  <circle cx="130" cy="182" r="6" fill="url(#gold)"/>
+  <circle cx="130" cy="182" r="15" stroke="#F2C46D" stroke-width="2"><animate attributeName="r" values="15;30" dur="2.4s" begin="0s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;0" dur="2.4s" begin="0s" repeatCount="indefinite"/></circle>
+  <text class="mono" x="130" y="80" text-anchor="middle" font-size="12" font-weight="800" letter-spacing="3" fill="#F2C46D">2024 → NOW</text>
+  <text class="sans" x="130" y="110" text-anchor="middle" font-size="18" font-weight="800" fill="#F6F1E7">Event Coordinator</text>
+  <text class="sans" x="130" y="133" text-anchor="middle" font-size="13.5" fill="#A39E95">BIHER · CSE department</text>
+</g>
+<g class="fu" style="animation-delay:0.95s">
+  <line x1="365" y1="200" x2="365" y2="232" stroke="#22E4FF" stroke-opacity=".5" stroke-dasharray="2 4"/>
+  <circle cx="365" cy="182" r="15" fill="#0B0B10" stroke="#22E4FF" stroke-width="2"/>
+  <circle cx="365" cy="182" r="6" fill="url(#gold)"/>
+  <circle cx="365" cy="182" r="15" stroke="#22E4FF" stroke-width="2"><animate attributeName="r" values="15;30" dur="2.4s" begin="0.48s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;0" dur="2.4s" begin="0.48s" repeatCount="indefinite"/></circle>
+  <text class="mono" x="365" y="258" text-anchor="middle" font-size="12" font-weight="800" letter-spacing="3" fill="#22E4FF">2025 → NOW</text>
+  <text class="sans" x="365" y="288" text-anchor="middle" font-size="18" font-weight="800" fill="#F6F1E7">Google Student Ambassador</text>
+  <text class="sans" x="365" y="311" text-anchor="middle" font-size="13.5" fill="#A39E95">Google Developer Program · GID 3150</text>
+</g>
+<g class="fu" style="animation-delay:1.2999999999999998s">
+  <line x1="600" y1="146" x2="600" y2="164" stroke="#9B5CFF" stroke-opacity=".5" stroke-dasharray="2 4"/>
+  <circle cx="600" cy="182" r="15" fill="#0B0B10" stroke="#9B5CFF" stroke-width="2"/>
+  <circle cx="600" cy="182" r="6" fill="url(#gold)"/>
+  <circle cx="600" cy="182" r="15" stroke="#9B5CFF" stroke-width="2"><animate attributeName="r" values="15;30" dur="2.4s" begin="0.96s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;0" dur="2.4s" begin="0.96s" repeatCount="indefinite"/></circle>
+  <text class="mono" x="600" y="80" text-anchor="middle" font-size="12" font-weight="800" letter-spacing="3" fill="#9B5CFF">2025 → NOW</text>
+  <text class="sans" x="600" y="110" text-anchor="middle" font-size="18" font-weight="800" fill="#F6F1E7">Campus Ambassador</text>
+  <text class="sans" x="600" y="133" text-anchor="middle" font-size="13.5" fill="#A39E95">HCLTech</text>
+</g>
+<g class="fu" style="animation-delay:1.65s">
+  <line x1="835" y1="200" x2="835" y2="232" stroke="#FF3D9A" stroke-opacity=".5" stroke-dasharray="2 4"/>
+  <circle cx="835" cy="182" r="15" fill="#0B0B10" stroke="#FF3D9A" stroke-width="2"/>
+  <circle cx="835" cy="182" r="6" fill="url(#gold)"/>
+  <circle cx="835" cy="182" r="15" stroke="#FF3D9A" stroke-width="2"><animate attributeName="r" values="15;30" dur="2.4s" begin="1.44s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;0" dur="2.4s" begin="1.44s" repeatCount="indefinite"/></circle>
+  <text class="mono" x="835" y="258" text-anchor="middle" font-size="12" font-weight="800" letter-spacing="3" fill="#FF3D9A">2026</text>
+  <text class="sans" x="835" y="288" text-anchor="middle" font-size="18" font-weight="800" fill="#F6F1E7">Lead Builder &amp; Presenter</text>
+  <text class="sans" x="835" y="311" text-anchor="middle" font-size="13.5" fill="#A39E95">Genesis Hackathon · 2nd Overall + Domain 1st</text>
+</g>
+<g class="fu" style="animation-delay:2s">
+  <line x1="1070" y1="146" x2="1070" y2="164" stroke="#7CFFB2" stroke-opacity=".5" stroke-dasharray="2 4"/>
+  <circle cx="1070" cy="182" r="15" fill="#0B0B10" stroke="#7CFFB2" stroke-width="2"/>
+  <circle cx="1070" cy="182" r="6" fill="url(#gold)"/>
+  <circle cx="1070" cy="182" r="15" stroke="#7CFFB2" stroke-width="2"><animate attributeName="r" values="15;30" dur="2.4s" begin="1.92s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;0" dur="2.4s" begin="1.92s" repeatCount="indefinite"/></circle>
+  <text class="mono" x="1070" y="80" text-anchor="middle" font-size="12" font-weight="800" letter-spacing="3" fill="#7CFFB2">2026</text>
+  <text class="sans" x="1070" y="110" text-anchor="middle" font-size="18" font-weight="800" fill="#F6F1E7">ML &amp; Backend Engineer</text>
+  <text class="sans" x="1070" y="133" text-anchor="middle" font-size="13.5" fill="#A39E95">ISRO BAH · Team SatBridge</text>
+</g>
+<g class="fi" style="animation-delay:2.6s"><path d="M1128,175 L1140,182 L1128,189 Z" fill="#F2C46D"/></g>
+</svg>

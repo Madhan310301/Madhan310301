@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="600" height="340" viewBox="0 0 600 340" role="img" aria-label="HealAI — Health monitoring that thinks at the edge. A decentralised cloud-edge framework for real-time IoT health monitoring, with predictive alerts built in. Outcome: ~25% lower API latency vs. cloud-only" fill="none">
+<title>HealAI — Health monitoring that thinks at the edge. A decentralised cloud-edge framework for real-time IoT health monitoring, with predictive alerts built in. Outcome: ~25% lower API latency vs. cloud-only</title>
+<style>
+.sans{font-family:'Segoe UI','SF Pro Display',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Inter,Arial,sans-serif}
+.serif{font-family:'Playfair Display','Didot','Bodoni 72','Bodoni MT',Georgia,'Times New Roman',serif}
+.mono{font-family:'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'Courier New',monospace}
+.fu{opacity:0;animation:fu 1s cubic-bezier(.2,.8,.2,1) forwards}
+.fi{opacity:0;animation:fi 1.2s ease forwards}
+@keyframes fu{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fi{from{opacity:0}to{opacity:1}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.fu,.fi{opacity:1}}
+</style>
+
+<defs>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#FFF1C9"/>
+  <stop offset=".38" stop-color="#F2C46D"/>
+  <stop offset=".72" stop-color="#C8922E"/>
+  <stop offset="1" stop-color="#FFE3A3"/>
+</linearGradient>
+<linearGradient id="goldH" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#C8922E"/>
+  <stop offset=".5" stop-color="#FFF1C9"/>
+  <stop offset="1" stop-color="#C8922E"/>
+</linearGradient>
+<linearGradient id="holo" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#22E4FF"/>
+  <stop offset=".35" stop-color="#9B5CFF"/>
+  <stop offset=".7" stop-color="#FF3D9A"/>
+  <stop offset="1" stop-color="#F2C46D"/>
+</linearGradient>
+<linearGradient id="ps" gradientUnits="userSpaceOnUse" x1="-226" y1="0" x2="34" y2="0">
+  <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+  <stop offset=".5" stop-color="#fff" stop-opacity=".85"/>
+  <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  <animate attributeName="x1" values="-226;394" dur="4.5s" begin="2.8s" repeatCount="indefinite"/>
+  <animate attributeName="x2" values="34;654" dur="4.5s" begin="2.8s" repeatCount="indefinite"/>
+</linearGradient>
+<radialGradient id="cg" cx="1" cy="0" r="1"><stop offset="0" stop-color="#7CFFB2" stop-opacity=".22"/><stop offset=".6" stop-color="#7CFFB2" stop-opacity="0"/></radialGradient>
+<radialGradient id="planet" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#22E4FF"/><stop offset=".6" stop-color="#9B5CFF"/><stop offset="1" stop-color="#1b0d3a"/></radialGradient>
+<filter id="cglow" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<clipPath id="cf"><path d="M25,1 H575 A24,24 0 0 1 599,25 V315 A24,24 0 0 1 575,339 H25 A24,24 0 0 1 1,315 V25 A24,24 0 0 1 25,1 Z"/></clipPath>
+</defs>
+<g clip-path="url(#cf)">
+  <rect width="600" height="340" fill="#0B0B10"/>
+  <rect width="600" height="340" fill="url(#cg)"/>
+  <g opacity="0"><path d="M523.3,20.400000000000002 Q524.3259999999999,25.074 529,26.1 Q524.3259999999999,27.126 523.3,31.8 Q522.274,27.126 517.5999999999999,26.1 Q522.274,25.074 523.3,20.400000000000002 Z" fill="#FFF1C9"/><animate attributeName="opacity" values="0;1;0" dur="2.92s" begin="3.32s" repeatCount="indefinite"/></g><g opacity="0"><path d="M517.1,37.9 Q517.7660000000001,40.934000000000005 520.8000000000001,41.6 Q517.7660000000001,42.266 517.1,45.300000000000004 Q516.434,42.266 513.4,41.6 Q516.434,40.934000000000005 517.1,37.9 Z" fill="#FFF1C9"/><animate attributeName="opacity" values="0;1;0" dur="4.96s" begin="1.46s" repeatCount="indefinite"/></g><g opacity="0"><path d="M456.6,91.7 Q457.55400000000003,96.046 461.90000000000003,97 Q457.55400000000003,97.954 456.6,102.3 Q455.646,97.954 451.3,97 Q455.646,96.046 456.6,91.7 Z" fill="#FFF1C9"/><animate attributeName="opacity" values="0;1;0" dur="4.28s" begin="2.02s" repeatCount="indefinite"/></g><g opacity="0"><path d="M462,138.5 Q463.026,143.17399999999998 467.7,144.2 Q463.026,145.226 462,149.89999999999998 Q460.974,145.226 456.3,144.2 Q460.974,143.17399999999998 462,138.5 Z" fill="#F2C46D"/><animate attributeName="opacity" values="0;1;0" dur="4.00s" begin="3.71s" repeatCount="indefinite"/></g><g opacity="0"><path d="M348.4,131.2 Q349.37199999999996,135.628 353.79999999999995,136.6 Q349.37199999999996,137.572 348.4,142 Q347.428,137.572 343,136.6 Q347.428,135.628 348.4,131.2 Z" fill="#F2C46D"/><animate attributeName="opacity" values="0;1;0" dur="3.77s" begin="1.41s" repeatCount="indefinite"/></g>
+</g>
+<path d="M25,1 H575 A24,24 0 0 1 599,25 V315 A24,24 0 0 1 575,339 H25 A24,24 0 0 1 1,315 V25 A24,24 0 0 1 25,1 Z" stroke="url(#goldH)" stroke-opacity=".35" stroke-width="1.4"/>
+<path d="M25,1 H575 A24,24 0 0 1 599,25 V315 A24,24 0 0 1 575,339 H25 A24,24 0 0 1 1,315 V25 A24,24 0 0 1 25,1 Z" pathLength="100" stroke="#7CFFB2" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="10 90" fill="none">
+  <animate attributeName="stroke-dashoffset" values="100;0" dur="7s" begin="3.3000000000000003s" repeatCount="indefinite"/>
+</path>
+
+<g class="fi">
+  <text class="mono" x="34" y="49" font-size="12" font-weight="700" fill="#F2C46D">04 /</text>
+  <rect x="74" y="32" width="194.5" height="24" rx="12" fill="#7CFFB2" fill-opacity=".1" stroke="#7CFFB2" stroke-opacity=".55"/>
+  <text class="mono" x="85" y="48" font-size="10.5" font-weight="700" fill="#7CFFB2" textLength="172.5" lengthAdjust="spacing">IOT HEALTH · CLOUD-EDGE</text>
+</g>
+<g class="fi" style="animation-delay:.3s" transform="translate(432 22)">
+<rect x="8" y="22" width="114" height="80" rx="10" fill="#111118" stroke="#7CFFB2" stroke-opacity=".3"/>
+<path d="M14,70 H40 L48,70 L54,44 L62,94 L70,56 L76,70 H116" stroke="#7CFFB2" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" pathLength="100" stroke-dasharray="100" filter="url(#cglow)"><animate attributeName="stroke-dashoffset" values="100;0;0;-100" keyTimes="0;.45;.6;1" dur="2.2s" repeatCount="indefinite"/></path>
+<text class="mono" x="18" y="40" font-size="10" font-weight="800" fill="#7CFFB2">♥ <tspan>72 BPM<animate attributeName="opacity" values="1;.35;1" dur="1.1s" repeatCount="indefinite"/></tspan></text>
+<circle cx="110" cy="36" r="4" fill="#FF3D9A"><animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/></circle>
+<text class="mono" x="65" y="126" text-anchor="middle" font-size="9.5" font-weight="700" fill="#A39E95">EDGE <tspan fill="#7CFFB2">⇄</tspan> CLOUD</text></g>
+
+<g class="fu" style="animation-delay:.15s">
+  <text class="sans" x="32" y="116" font-size="40" font-weight="800" letter-spacing="-.5" fill="#F6F1E7">HealAI</text>
+  <text class="sans" x="32" y="116" font-size="40" font-weight="800" letter-spacing="-.5" fill="url(#ps)">HealAI</text>
+  <text class="serif" x="34" y="149" font-size="19" font-style="italic" fill="#F2C46D">Health monitoring that thinks at the edge.</text>
+</g>
+<g class="fu sans" style="animation-delay:.3s" font-size="14.5" fill="#BDB7AC">
+  <text x="34" y="186">A decentralised cloud-edge framework for real-time IoT health</text><text x="34" y="207">monitoring, with predictive alerts built in.</text>
+</g>
+<g class="fu" style="animation-delay:.45s"><rect x="34" y="252" width="53" height="24" rx="12" fill="#7CFFB2" fill-opacity=".08" stroke="#7CFFB2" stroke-opacity=".4"/><text class="mono" x="44" y="268" font-size="11" font-weight="700" fill="#F6F1E7" fill-opacity=".9" textLength="33" lengthAdjust="spacing">React</text><rect x="94" y="252" width="66.2" height="24" rx="12" fill="#7CFFB2" fill-opacity=".08" stroke="#7CFFB2" stroke-opacity=".4"/><text class="mono" x="104" y="268" font-size="11" font-weight="700" fill="#F6F1E7" fill-opacity=".9" textLength="46.2" lengthAdjust="spacing">Node.js</text><rect x="167.2" y="252" width="66.2" height="24" rx="12" fill="#7CFFB2" fill-opacity=".08" stroke="#7CFFB2" stroke-opacity=".4"/><text class="mono" x="177.2" y="268" font-size="11" font-weight="700" fill="#F6F1E7" fill-opacity=".9" textLength="46.2" lengthAdjust="spacing">Express</text><rect x="240.39999999999998" y="252" width="66.2" height="24" rx="12" fill="#7CFFB2" fill-opacity=".08" stroke="#7CFFB2" stroke-opacity=".4"/><text class="mono" x="250.39999999999998" y="268" font-size="11" font-weight="700" fill="#F6F1E7" fill-opacity=".9" textLength="46.2" lengthAdjust="spacing">MongoDB</text><rect x="313.59999999999997" y="252" width="59.6" height="24" rx="12" fill="#7CFFB2" fill-opacity=".08" stroke="#7CFFB2" stroke-opacity=".4"/><text class="mono" x="323.59999999999997" y="268" font-size="11" font-weight="700" fill="#F6F1E7" fill-opacity=".9" textLength="39.6" lengthAdjust="spacing">Python</text></g>
+<g class="fu" style="animation-delay:.6s">
+  <line x1="34" y1="293" x2="566" y2="293" stroke="#F2C46D" stroke-opacity=".14"/>
+  <text class="mono" x="34" y="321" font-size="11" font-weight="800" letter-spacing="2" fill="#7CFFB2">▲ OUTCOME</text>
+  <text class="sans" x="138" y="321" font-size="15" font-weight="700" fill="#F6F1E7">~25% lower API latency vs. cloud-only</text>
+  
+</g>
+</svg>

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="120" viewBox="0 0 1200 120" role="img" aria-label="04 — FEATURED BUILDS" fill="none">
+<title>04 — FEATURED BUILDS</title>
+<style>
+.sans{font-family:'Segoe UI','SF Pro Display',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Inter,Arial,sans-serif}
+.serif{font-family:'Playfair Display','Didot','Bodoni 72','Bodoni MT',Georgia,'Times New Roman',serif}
+.mono{font-family:'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'Courier New',monospace}
+.fu{opacity:0;animation:fu 1s cubic-bezier(.2,.8,.2,1) forwards}
+.fi{opacity:0;animation:fi 1.2s ease forwards}
+@keyframes fu{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fi{from{opacity:0}to{opacity:1}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.fu,.fi{opacity:1}}
+</style>
+
+<defs>
+
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#FFF1C9"/>
+  <stop offset=".38" stop-color="#F2C46D"/>
+  <stop offset=".72" stop-color="#C8922E"/>
+  <stop offset="1" stop-color="#FFE3A3"/>
+</linearGradient>
+<linearGradient id="goldH" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#C8922E"/>
+  <stop offset=".5" stop-color="#FFF1C9"/>
+  <stop offset="1" stop-color="#C8922E"/>
+</linearGradient>
+<linearGradient id="holo" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#22E4FF"/>
+  <stop offset=".35" stop-color="#9B5CFF"/>
+  <stop offset=".7" stop-color="#FF3D9A"/>
+  <stop offset="1" stop-color="#F2C46D"/>
+</linearGradient>
+<linearGradient id="sh" gradientUnits="userSpaceOnUse" x1="-60" y1="0" x2="200" y2="0">
+  <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+  <stop offset=".5" stop-color="#fff" stop-opacity=".85"/>
+  <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  <animate attributeName="x1" values="-60;685" dur="4.5s" begin="0.8s" repeatCount="indefinite"/>
+  <animate attributeName="x2" values="200;945" dur="4.5s" begin="0.8s" repeatCount="indefinite"/>
+</linearGradient>
+<clipPath id="f"><path d="M23,1 H1177 A22,22 0 0 1 1199,23 V97 A22,22 0 0 1 1177,119 H23 A22,22 0 0 1 1,97 V23 A22,22 0 0 1 23,1 Z"/></clipPath>
+<filter id="b" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="30"/></filter>
+<linearGradient id="ln" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F2C46D" stop-opacity=".5"/><stop offset="1" stop-color="#F2C46D" stop-opacity=".05"/></linearGradient>
+<radialGradient id="pulse"><stop offset="0" stop-color="#FFF1C9"/><stop offset="1" stop-color="#F2C46D" stop-opacity="0"/></radialGradient>
+</defs>
+<g clip-path="url(#f)">
+  <rect width="1200" height="120" fill="#0B0B10"/>
+  <g filter="url(#b)">
+    <ellipse cx="80" cy="60" rx="120" ry="50" fill="#C8922E" opacity=".35"><animate attributeName="cx" values="80;180;80" dur="9s" repeatCount="indefinite"/></ellipse>
+    <ellipse cx="1080" cy="70" rx="160" ry="50" fill="#9B5CFF" opacity=".3"><animate attributeName="cx" values="1080;960;1080" dur="11s" repeatCount="indefinite"/></ellipse>
+  </g>
+  <g opacity="0"><path d="M1016.7,36.3 Q1017.33,39.169999999999995 1020.2,39.8 Q1017.33,40.43 1016.7,43.3 Q1016.07,40.43 1013.2,39.8 Q1016.07,39.169999999999995 1016.7,36.3 Z" fill="#FFF1C9"/><animate attributeName="opacity" values="0;1;0" dur="4.78s" begin="2.04s" repeatCount="indefinite"/></g><g opacity="0"><path d="M1069.2,92.7 Q1069.65,94.75 1071.7,95.2 Q1069.65,95.65 1069.2,97.7 Q1068.75,95.65 1066.7,95.2 Q1068.75,94.75 1069.2,92.7 Z" fill="#FFF1C9"/><animate attributeName="opacity" values="0;1;0" dur="3.70s" begin="1.47s" repeatCount="indefinite"/></g><g opacity="0"><path d="M678.7,67.4 Q679.528,71.172 683.3000000000001,72 Q679.528,72.828 678.7,76.6 Q677.8720000000001,72.828 674.1,72 Q677.8720000000001,71.172 678.7,67.4 Z" fill="#FFF1C9"/><animate attributeName="opacity" values="0;1;0" dur="3.96s" begin="1.21s" repeatCount="indefinite"/></g><g opacity="0"><path d="M1040.9,65.39999999999999 Q1041.872,69.828 1046.3000000000002,70.8 Q1041.872,71.77199999999999 1040.9,76.2 Q1039.928,71.77199999999999 1035.5,70.8 Q1039.928,69.828 1040.9,65.39999999999999 Z" fill="#F2C46D"/><animate attributeName="opacity" values="0;1;0" dur="5.69s" begin="0.50s" repeatCount="indefinite"/></g><g opacity="0"><path d="M584.1,84.1 Q584.5500000000001,86.14999999999999 586.6,86.6 Q584.5500000000001,87.05 584.1,89.1 Q583.65,87.05 581.6,86.6 Q583.65,86.14999999999999 584.1,84.1 Z" fill="#FFF1C9"/><animate attributeName="opacity" values="0;1;0" dur="4.29s" begin="2.73s" repeatCount="indefinite"/></g><g opacity="0"><path d="M1085.4,84.4 Q1085.958,86.942 1088.5,87.5 Q1085.958,88.058 1085.4,90.6 Q1084.842,88.058 1082.3000000000002,87.5 Q1084.842,86.942 1085.4,84.4 Z" fill="#ffffff"/><animate attributeName="opacity" values="0;1;0" dur="3.41s" begin="3.94s" repeatCount="indefinite"/></g>
+</g>
+<path d="M23,1 H1177 A22,22 0 0 1 1199,23 V97 A22,22 0 0 1 1177,119 H23 A22,22 0 0 1 1,97 V23 A22,22 0 0 1 23,1 Z" stroke="url(#goldH)" stroke-opacity=".35" stroke-width="1.5"/>
+<path d="M23,1 H1177 A22,22 0 0 1 1199,23 V97 A22,22 0 0 1 1177,119 H23 A22,22 0 0 1 1,97 V23 A22,22 0 0 1 23,1 Z" pathLength="100" stroke="#F2C46D" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 94" fill="none">
+  <animate attributeName="stroke-dashoffset" values="100;0" dur="9s" begin="2.8s" repeatCount="indefinite"/>
+</path>
+
+<g class="fi"><g><path d="M70,43 Q73.06,56.94 87,60 Q73.06,63.06 70,77 Q66.94,63.06 53,60 Q66.94,56.94 70,43 Z" fill="#F2C46D"/><animateTransform attributeName="transform" type="rotate" from="0 70 60" to="360 70 60" dur="8s" repeatCount="indefinite"/></g>
+<g opacity=".9"><path d="M85,42 Q85.9,46.1 90,47 Q85.9,47.9 85,52 Q84.1,47.9 80,47 Q84.1,46.1 85,42 Z" fill="#22E4FF"/><animate attributeName="opacity" values="0;1;0" dur="1.8s" repeatCount="indefinite"/></g>
+<g><path d="M55,70 Q55.72,73.28 59,74 Q55.72,74.72 55,78 Q54.28,74.72 51,74 Q54.28,73.28 55,70 Z" fill="#FF3D9A"/><animate attributeName="opacity" values="1;0;1" dur="2.2s" repeatCount="indefinite"/></g></g>
+<line x1="112" y1="30" x2="112" y2="90" stroke="#F2C46D" stroke-opacity=".25"/>
+<text class="serif fu" x="132" y="80" font-size="56" font-style="italic" fill="#F2C46D" fill-opacity=".08" stroke="url(#gold)" stroke-width="1.2" style="animation-delay:.1s">04</text>
+<g class="fu" style="animation-delay:.25s">
+  <text class="sans" x="212" y="66" font-size="30" font-weight="800" letter-spacing="6" fill="#F6F1E7">FEATURED BUILDS</text>
+  <text class="sans" x="212" y="66" font-size="30" font-weight="800" letter-spacing="6" fill="url(#sh)">FEATURED BUILDS</text>
+  <text class="mono" x="214" y="94" font-size="13" fill="#A39E95"><tspan fill="#FF3D9A">//</tspan> shipped, measured, real</text>
+</g>
+<g class="fi" style="animation-delay:.5s">
+  <text class="mono" x="1128" y="42" text-anchor="end" font-size="10.5" letter-spacing="3" fill="#6E6A64">SECTION 04 / 08</text>
+  <line x1="639" y1="62" x2="1118" y2="62" stroke="url(#ln)" stroke-width="1.2"/>
+  <ellipse cy="62" rx="34" ry="2.2" fill="url(#pulse)"><animate attributeName="cx" values="639;1110" dur="3.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.1;.85;1" dur="3.2s" repeatCount="indefinite"/></ellipse>
+  <rect x="1124" y="56" width="12" height="12" fill="#F2C46D" transform="rotate(45 1130 62)"><animateTransform attributeName="transform" type="rotate" from="45 1130 62" to="405 1130 62" dur="6s" repeatCount="indefinite"/></rect>
+</g>
+</svg>

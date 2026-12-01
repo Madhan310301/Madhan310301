@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="130" viewBox="0 0 1200 130" role="img" aria-label="Tech ticker: PYTHON , PYTORCH , TENSORFLOW , FAISS , OPENCV , YOLOV8 , LANGCHAIN , FASTAPI , NEXT.JS , REACT , NODE.JS , SUPABASE , ESP32-C3 , DOCKER , AWS , " fill="none">
+<title>Tech ticker: PYTHON , PYTORCH , TENSORFLOW , FAISS , OPENCV , YOLOV8 , LANGCHAIN , FASTAPI , NEXT.JS , REACT , NODE.JS , SUPABASE , ESP32-C3 , DOCKER , AWS , </title>
+<style>
+.sans{font-family:'Segoe UI','SF Pro Display',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Inter,Arial,sans-serif}
+.serif{font-family:'Playfair Display','Didot','Bodoni 72','Bodoni MT',Georgia,'Times New Roman',serif}
+.mono{font-family:'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'Courier New',monospace}
+.fu{opacity:0;animation:fu 1s cubic-bezier(.2,.8,.2,1) forwards}
+.fi{opacity:0;animation:fi 1.2s ease forwards}
+@keyframes fu{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fi{from{opacity:0}to{opacity:1}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.fu,.fi{opacity:1}}
+</style>
+
+<defs>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#FFF1C9"/>
+  <stop offset=".38" stop-color="#F2C46D"/>
+  <stop offset=".72" stop-color="#C8922E"/>
+  <stop offset="1" stop-color="#FFE3A3"/>
+</linearGradient>
+<linearGradient id="goldH" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#C8922E"/>
+  <stop offset=".5" stop-color="#FFF1C9"/>
+  <stop offset="1" stop-color="#C8922E"/>
+</linearGradient>
+<linearGradient id="holo" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#22E4FF"/>
+  <stop offset=".35" stop-color="#9B5CFF"/>
+  <stop offset=".7" stop-color="#FF3D9A"/>
+  <stop offset="1" stop-color="#F2C46D"/>
+</linearGradient><linearGradient id="tsh" gradientUnits="userSpaceOnUse" x1="-460" y1="0" x2="-200" y2="0">
+  <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+  <stop offset=".5" stop-color="#fff" stop-opacity=".85"/>
+  <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  <animate attributeName="x1" values="-460;1400" dur="3.5s" begin="0s" repeatCount="indefinite"/>
+  <animate attributeName="x2" values="-200;1660" dur="3.5s" begin="0s" repeatCount="indefinite"/>
+</linearGradient></defs>
+<g transform="rotate(2.2 600 65)">
+  <rect x="-60" y="48" width="1320" height="36" fill="#0B0B10" stroke="#F2C46D" stroke-opacity=".5"/>
+  <g class="mono" fill="#F2C46D" fill-opacity=".85">
+    <g transform="translate(-60 72)"><text x="0" textLength="1120" lengthAdjust="spacing" font-size="14" font-weight="700">SHIPPED, NOT JUST DEMOED ✦ HONEST METRICS ✦ OPEN TO WORK ✦ GENESIS '26 PRIZE WINNER ✦ GOOGLE STUDENT AMBASSADOR ✦ CGPA 9.5 ✦ </text><text x="1120" textLength="1120" lengthAdjust="spacing" font-size="14" font-weight="700">SHIPPED, NOT JUST DEMOED ✦ HONEST METRICS ✦ OPEN TO WORK ✦ GENESIS '26 PRIZE WINNER ✦ GOOGLE STUDENT AMBASSADOR ✦ CGPA 9.5 ✦ </text><text x="2240" textLength="1120" lengthAdjust="spacing" font-size="14" font-weight="700">SHIPPED, NOT JUST DEMOED ✦ HONEST METRICS ✦ OPEN TO WORK ✦ GENESIS '26 PRIZE WINNER ✦ GOOGLE STUDENT AMBASSADOR ✦ CGPA 9.5 ✦ </text><text x="3360" textLength="1120" lengthAdjust="spacing" font-size="14" font-weight="700">SHIPPED, NOT JUST DEMOED ✦ HONEST METRICS ✦ OPEN TO WORK ✦ GENESIS '26 PRIZE WINNER ✦ GOOGLE STUDENT AMBASSADOR ✦ CGPA 9.5 ✦ </text>
+      <animateTransform attributeName="transform" type="translate" values="-1180 72;-60 72" dur="18.7s" repeatCount="indefinite"/></g>
+  </g>
+</g>
+<g transform="rotate(-2.2 600 65)">
+  <rect x="-60" y="44" width="1320" height="40" fill="url(#goldH)"/>
+  <rect x="-60" y="44" width="1320" height="40" fill="url(#tsh)" opacity=".5"/>
+  <g class="sans" fill="#07070B">
+    <g transform="translate(-60 70)"><text x="0" textLength="1438.4" lengthAdjust="spacing" font-size="16" font-weight="800">PYTHON ✦ PYTORCH ✦ TENSORFLOW ✦ FAISS ✦ OPENCV ✦ YOLOV8 ✦ LANGCHAIN ✦ FASTAPI ✦ NEXT.JS ✦ REACT ✦ NODE.JS ✦ SUPABASE ✦ ESP32-C3 ✦ DOCKER ✦ AWS ✦ </text><text x="1438.4" textLength="1438.4" lengthAdjust="spacing" font-size="16" font-weight="800">PYTHON ✦ PYTORCH ✦ TENSORFLOW ✦ FAISS ✦ OPENCV ✦ YOLOV8 ✦ LANGCHAIN ✦ FASTAPI ✦ NEXT.JS ✦ REACT ✦ NODE.JS ✦ SUPABASE ✦ ESP32-C3 ✦ DOCKER ✦ AWS ✦ </text><text x="2876.8" textLength="1438.4" lengthAdjust="spacing" font-size="16" font-weight="800">PYTHON ✦ PYTORCH ✦ TENSORFLOW ✦ FAISS ✦ OPENCV ✦ YOLOV8 ✦ LANGCHAIN ✦ FASTAPI ✦ NEXT.JS ✦ REACT ✦ NODE.JS ✦ SUPABASE ✦ ESP32-C3 ✦ DOCKER ✦ AWS ✦ </text>
+      <animateTransform attributeName="transform" type="translate" values="-60 70;-1498.4 70" dur="20.5s" repeatCount="indefinite"/></g>
+  </g>
+</g>
+</svg>

@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="600" height="340" viewBox="0 0 600 340" role="img" aria-label="SatBridge — Search SAR with optical — and back again. A ResNet18 DualEncoder trained with InfoNCE loss maps SAR and optical satellite images into one shared 256-d embedding space; FAISS + FastAPI serve the cross-modal nearest-neighbour search. Outcome: Trained on ~75,724 SEN1-2 image pairs" fill="none">
+<title>SatBridge — Search SAR with optical — and back again. A ResNet18 DualEncoder trained with InfoNCE loss maps SAR and optical satellite images into one shared 256-d embedding space; FAISS + FastAPI serve the cross-modal nearest-neighbour search. Outcome: Trained on ~75,724 SEN1-2 image pairs</title>
+<style>
+.sans{font-family:'Segoe UI','SF Pro Display',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Inter,Arial,sans-serif}
+.serif{font-family:'Playfair Display','Didot','Bodoni 72','Bodoni MT',Georgia,'Times New Roman',serif}
+.mono{font-family:'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'Courier New',monospace}
+.fu{opacity:0;animation:fu 1s cubic-bezier(.2,.8,.2,1) forwards}
+.fi{opacity:0;animation:fi 1.2s ease forwards}
+@keyframes fu{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fi{from{opacity:0}to{opacity:1}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.fu,.fi{opacity:1}}
+</style>
+
+<defs>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#FFF1C9"/>
+  <stop offset=".38" stop-color="#F2C46D"/>
+  <stop offset=".72" stop-color="#C8922E"/>
+  <stop offset="1" stop-color="#FFE3A3"/>
+</linearGradient>
+<linearGradient id="goldH" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#C8922E"/>
+  <stop offset=".5" stop-color="#FFF1C9"/>
+  <stop offset="1" stop-color="#C8922E"/>
+</linearGradient>
+<linearGradient id="holo" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#22E4FF"/>
+  <stop offset=".35" stop-color="#9B5CFF"/>
+  <stop offset=".7" stop-color="#FF3D9A"/>
+  <stop offset="1" stop-color="#F2C46D"/>
+</linearGradient>
+<linearGradient id="ps" gradientUnits="userSpaceOnUse" x1="-226" y1="0" x2="34" y2="0">
+  <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+  <stop offset=".5" stop-color="#fff" stop-opacity=".85"/>
+  <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  <animate attributeName="x1" values="-226;394" dur="4.5s" begin="1s" repeatCount="indefinite"/>
+  <animate attributeName="x2" values="34;654" dur="4.5s" begin="1s" repeatCount="indefinite"/>
+</linearGradient>
+<radialGradient id="cg" cx="1" cy="0" r="1"><stop offset="0" stop-color="#22E4FF" stop-opacity=".22"/><stop offset=".6" stop-color="#22E4FF" stop-opacity="0"/></radialGradient>
+<radialGradient id="planet" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#22E4FF"/><stop offset=".6" stop-color="#9B5CFF"/><stop offset="1" stop-color="#1b0d3a"/></radialGradient>
+<filter id="cglow" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<clipPath id="cf"><path d="M25,1 H575 A24,24 0 0 1 599,25 V315 A24,24 0 0 1 575,339 H25 A24,24 0 0 1 1,315 V25 A24,24 0 0 1 25,1 Z"/></clipPath>
+</defs>
+<g clip-path="url(#cf)">
+  <rect width="600" height="340" fill="#0B0B10"/>
+  <rect width="600" height="340" fill="url(#cg)"/>
+  <g opacity="0"><path d="M501.7,21.599999999999998 Q502.384,24.715999999999998 505.5,25.4 Q502.384,26.084 501.7,29.2 Q501.01599999999996,26.084 497.9,25.4 Q501.01599999999996,24.715999999999998 501.7,21.599999999999998 Z" fill="#F2C46D"/><animate attributeName="opacity" values="0;1;0" dur="2.67s" begin="3.05s" repeatCount="indefinite"/></g><g opacity="0"><path d="M436.3,39.6 Q436.858,42.142 439.40000000000003,42.7 Q436.858,43.258 436.3,45.800000000000004 Q435.742,43.258 433.2,42.7 Q435.742,42.142 436.3,39.6 Z" fill="#FFF1C9"/><animate attributeName="opacity" values="0;1;0" dur="4.39s" begin="0.78s" repeatCount="indefinite"/></g><g opacity="0"><path d="M499.9,81.5 Q500.83599999999996,85.76400000000001 505.09999999999997,86.7 Q500.83599999999996,87.636 499.9,91.9 Q498.964,87.636 494.7,86.7 Q498.964,85.76400000000001 499.9,81.5 Z" fill="#ffffff"/><animate attributeName="opacity" values="0;1;0" dur="5.57s" begin="1.29s" repeatCount="indefinite"/></g><g opacity="0"><path d="M380.3,110 Q381.038,113.362 384.40000000000003,114.1 Q381.038,114.838 380.3,118.19999999999999 Q379.562,114.838 376.2,114.1 Q379.562,113.362 380.3,110 Z" fill="#FFF1C9"/><animate attributeName="opacity" values="0;1;0" dur="5.39s" begin="2.16s" repeatCount="indefinite"/></g><g opacity="0"><path d="M545.7,57.8 Q546.726,62.474 551.4000000000001,63.5 Q546.726,64.526 545.7,69.2 Q544.6740000000001,64.526 540,63.5 Q544.6740000000001,62.474 545.7,57.8 Z" fill="#ffffff"/><animate attributeName="opacity" values="0;1;0" dur="5.17s" begin="1.68s" repeatCount="indefinite"/></g>
+</g>
+<path d="M25,1 H575 A24,24 0 0 1 599,25 V315 A24,24 0 0 1 575,339 H25 A24,24 0 0 1 1,315 V25 A24,24 0 0 1 25,1 Z" stroke="url(#goldH)" stroke-opacity=".35" stroke-width="1.4"/>
+<path d="M25,1 H575 A24,24 0 0 1 599,25 V315 A24,24 0 0 1 575,339 H25 A24,24 0 0 1 1,315 V25 A24,24 0 0 1 25,1 Z" pathLength="100" stroke="#22E4FF" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="10 90" fill="none">
+  <animate attributeName="stroke-dashoffset" values="100;0" dur="7s" begin="0s" repeatCount="indefinite"/>
+</path>
+
+<g class="fi">
+  <text class="mono" x="34" y="49" font-size="12" font-weight="700" fill="#F2C46D">01 /</text>
+  <rect x="74" y="32" width="247" height="24" rx="12" fill="#22E4FF" fill-opacity=".1" stroke="#22E4FF" stroke-opacity=".55"/>
+  <text class="mono" x="85" y="48" font-size="10.5" font-weight="700" fill="#22E4FF" textLength="225" lengthAdjust="spacing">ISRO BAH 2026 · CROSS-MODAL CV</text>
+</g>
+<g class="fi" style="animation-delay:.3s" transform="translate(432 22)">
+<circle cx="65" cy="70" r="27" fill="url(#planet)"/>
+<path d="M44,62 Q65,52 86,64" stroke="#fff" stroke-opacity=".25"/>
+<path d="M42,76 Q65,86 88,74" stroke="#fff" stroke-opacity=".15"/>
+<g transform="rotate(-22 65 70)">
+  <ellipse cx="65" cy="70" rx="58" ry="21" stroke="#fff" stroke-opacity=".18"/>
+  <g><rect x="-4" y="-3" width="8" height="6" rx="1.5" fill="#F2C46D"/><rect x="-15" y="-2" width="9" height="4" fill="#22E4FF"/><rect x="6" y="-2" width="9" height="4" fill="#22E4FF"/>
+    <animateMotion dur="6s" repeatCount="indefinite" path="M7,70 a58,21 0 1,0 116,0 a58,21 0 1,0 -116,0"/></g>
+</g>
+<path d="M65,70 L118,16" stroke="#22E4FF" stroke-width="1.5" stroke-dasharray="3 4"><animate attributeName="stroke-dashoffset" values="14;0" dur=".8s" repeatCount="indefinite"/></path>
+<path d="M65,70 L14,18" stroke="#FF3D9A" stroke-width="1.5" stroke-dasharray="3 4"><animate attributeName="stroke-dashoffset" values="14;0" dur=".8s" repeatCount="indefinite"/></path>
+<text class="mono" x="65" y="126" text-anchor="middle" font-size="9.5" font-weight="700" fill="#A39E95"><tspan fill="#FF3D9A">SAR</tspan> ⇄ <tspan fill="#22E4FF">OPTICAL</tspan></text></g>
+
+<g class="fu" style="animation-delay:.15s">
+  <text class="sans" x="32" y="116" font-size="40" font-weight="800" letter-spacing="-.5" fill="#F6F1E7">SatBridge</text>
+  <text class="sans" x="32" y="116" font-size="40" font-weight="800" letter-spacing="-.5" fill="url(#ps)">SatBridge</text>
+  <text class="serif" x="34" y="149" font-size="19" font-style="italic" fill="#F2C46D">Search SAR with optical — and back again.</text>
+</g>
+<g class="fu sans" style="animation-delay:.3s" font-size="14.5" fill="#BDB7AC">
+  <text x="34" y="186">A ResNet18 DualEncoder trained with InfoNCE loss maps SAR and</text><text x="34" y="207">optical satellite images into one shared 256-d embedding space;</text><text x="34" y="228">FAISS + FastAPI serve the cross-modal nearest-neighbour search.</text>
+</g>
+<g class="fu" style="animation-delay:.45s"><rect x="34" y="252" width="66.2" height="24" rx="12" fill="#22E4FF" fill-opacity=".08" stroke="#22E4FF" stroke-opacity=".4"/><text class="mono" x="44" y="268" font-size="11" font-weight="700" fill="#F6F1E7" fill-opacity=".9" textLength="46.2" lengthAdjust="spacing">PyTorch</text><rect x="107.2" y="252" width="72.8" height="24" rx="12" fill="#22E4FF" fill-opacity=".08" stroke="#22E4FF" stroke-opacity=".4"/><text class="mono" x="117.2" y="268" font-size="11" font-weight="700" fill="#F6F1E7" fill-opacity=".9" textLength="52.8" lengthAdjust="spacing">ResNet18</text><rect x="187" y="252" width="53" height="24" rx="12" fill="#22E4FF" fill-opacity=".08" stroke="#22E4FF" stroke-opacity=".4"/><text class="mono" x="197" y="268" font-size="11" font-weight="700" fill="#F6F1E7" fill-opacity=".9" textLength="33" lengthAdjust="spacing">FAISS</text><rect x="247" y="252" width="66.2" height="24" rx="12" fill="#22E4FF" fill-opacity=".08" stroke="#22E4FF" stroke-opacity=".4"/><text class="mono" x="257" y="268" font-size="11" font-weight="700" fill="#F6F1E7" fill-opacity=".9" textLength="46.2" lengthAdjust="spacing">FastAPI</text><rect x="320.2" y="252" width="66.2" height="24" rx="12" fill="#22E4FF" fill-opacity=".08" stroke="#22E4FF" stroke-opacity=".4"/><text class="mono" x="330.2" y="268" font-size="11" font-weight="700" fill="#F6F1E7" fill-opacity=".9" textLength="46.2" lengthAdjust="spacing">Next.js</text></g>
+<g class="fu" style="animation-delay:.6s">
+  <line x1="34" y1="293" x2="566" y2="293" stroke="#F2C46D" stroke-opacity=".14"/>
+  <text class="mono" x="34" y="321" font-size="11" font-weight="800" letter-spacing="2" fill="#22E4FF">▲ OUTCOME</text>
+  <text class="sans" x="138" y="321" font-size="15" font-weight="700" fill="#F6F1E7">Trained on ~75,724 SEN1-2 image pairs</text>
+  <text class="sans" x="566" y="323" text-anchor="end" font-size="20" font-weight="700" fill="#F2C46D">↗<animateTransform attributeName="transform" type="translate" values="0 0;3 -3;0 0" dur="1.6s" repeatCount="indefinite"/></text>
+</g>
+</svg>

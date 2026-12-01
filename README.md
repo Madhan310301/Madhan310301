@@ -1,256 +1,191 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="Madhan Kumar T, AI/ML Engineer, Full-Stack Developer and IoT Builder" width="100%"/>
-
-<br/>
-
-<a href="https://madhankumart.in"><img src="https://img.shields.io/badge/Portfolio-2B2F34?style=for-the-badge&logo=vercel&logoColor=E6E8EB&labelColor=0E0F11" alt="Portfolio"/></a> <a href="https://linkedin.com/in/madhankumart"><img src="https://img.shields.io/badge/LinkedIn-2B2F34?style=for-the-badge&logo=linkedin&logoColor=E6E8EB&labelColor=0E0F11" alt="LinkedIn"/></a> <a href="mailto:madhankumartbharathuniv@gmail.com"><img src="https://img.shields.io/badge/Email-2B2F34?style=for-the-badge&logo=gmail&logoColor=E6E8EB&labelColor=0E0F11" alt="Email"/></a> <a href="https://github.com/Madhan310301"><img src="https://img.shields.io/badge/GitHub-2B2F34?style=for-the-badge&logo=github&logoColor=E6E8EB&labelColor=0E0F11" alt="GitHub"/></a>
+<img src="assets/hero.svg" width="100%" alt="Madhan Kumar T — AI/ML Engineer, Full-Stack Developer and IoT Builder. B.Tech CSE at BIHER, Chennai. Open to work."/>
 
 <br/><br/>
 
-<img src="https://hits.sh/github.com/Madhan310301.svg?style=for-the-badge&color=2B2F34&labelColor=0E0F11&label=PROFILE+VIEWS" alt="Profile views"/>
-<img src="https://img.shields.io/github/followers/Madhan310301?style=for-the-badge&color=2B2F34&labelColor=0E0F11&label=FOLLOWERS" alt="Followers"/>
+<a href="https://madhankumart.in"><img src="assets/buttons/portfolio.svg" height="50" alt="Portfolio"/></a>
+<a href="https://linkedin.com/in/madhankumart"><img src="assets/buttons/linkedin.svg" height="50" alt="LinkedIn"/></a>
+<a href="mailto:madhankumartbharathuniv@gmail.com"><img src="assets/buttons/email.svg" height="50" alt="Email"/></a>
+<a href="https://github.com/Madhan310301?tab=repositories"><img src="assets/buttons/github.svg" height="50" alt="GitHub repositories"/></a>
+
+<br/><br/>
+
+<img src="https://hits.sh/github.com/Madhan310301.svg?style=for-the-badge&color=C8922E&labelColor=0B0B10&label=PROFILE%20VIEWS" alt="Profile views"/>
+<img src="https://img.shields.io/github/followers/Madhan310301?style=for-the-badge&color=C8922E&labelColor=0B0B10&label=FOLLOWERS&logo=github&logoColor=F2C46D" alt="Followers"/>
 
 </div>
 
-<br/>
+<img src="assets/ticker.svg" width="100%" alt="Python, PyTorch, TensorFlow, FAISS, OpenCV, YOLOv8, LangChain, FastAPI, Next.js, React, Node.js, Supabase, ESP32-C3, Docker, AWS"/>
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+<img src="assets/sections/01-about.svg" width="100%" alt="01 — About me"/>
 
-## About
+I'm a **third-year Computer Science Engineering student at BIHER, Chennai**, building intelligent systems where **machine learning, computer vision, IoT and full-stack product work** meet. I approach every build like a product engineer — from cross-modal satellite retrieval to IoT safety hardware shipped in 24 hours — and I care more about systems that are **reliable, measurable and shippable** than ones that only look good in a demo.
 
-I'm a third-year Computer Science Engineering student at BIHER, Chennai, building intelligent systems where machine learning, computer vision, IoT and full-stack product work meet. I approach every build like a product engineer, from cross-modal satellite retrieval to IoT safety hardware shipped in 24 hours, and I care more about systems that are reliable, measurable and shippable than ones that only look good in a demo.
+<img src="assets/stats.svg" width="100%" alt="At a glance: 2nd Overall Prize at Genesis Hackathon 2026 plus Domain 1st; CGPA 9.5 out of 10; 28+ end-to-end builds; ~75.7K image pairs trained for SatBridge at ISRO BAH 2026"/>
 
-| | |
-|---|---|
-| **Now building** | A high-impact software & AI engineering career, architecting solutions for complex real-world AI problems |
-| **Shipped fast** | **SafePathAI**, an IoT child-safety wearable built end to end in 24 hours: Overall 2nd Prize and Domain 1st Prize at Genesis Hackathon 2026 |
-| **Full stack** | React, Next.js, Node.js, FastAPI, Supabase |
-| **Deep focus** | Deep learning and retrieval systems: DualEncoder architectures, FAISS, contrastive / InfoNCE loss |
-| **Community** | Google Student Ambassador (GID 3150), HCLTech Campus Ambassador, Event Coordinator for BIHER CSE |
-| **Principle** | Honest metrics over inflated demos. I ship what's real, not what looks good on a slide |
-| **Open to** | Internships, freelancing, paid projects, startup roles |
+<table>
+<tr><td>🚀&nbsp;<b>Now&nbsp;building</b></td><td>A high-impact software &amp; AI engineering career — architecting solutions for complex, real-world AI problems</td></tr>
+<tr><td>🧠&nbsp;<b>Deep&nbsp;focus</b></td><td>Deep learning &amp; retrieval systems: DualEncoder architectures, FAISS, contrastive / InfoNCE loss</td></tr>
+<tr><td>⚡&nbsp;<b>Full&nbsp;stack</b></td><td>React, Next.js, Node.js, FastAPI, Supabase</td></tr>
+<tr><td>🤝&nbsp;<b>Community</b></td><td>Google Student Ambassador (GID 3150) · HCLTech Campus Ambassador · Event Coordinator, BIHER CSE</td></tr>
+<tr><td>🎯&nbsp;<b>Open&nbsp;to</b></td><td><b>Internships · Freelancing · Paid projects · Startup roles</b></td></tr>
+</table>
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+<img src="assets/sections/02-stack.svg" width="100%" alt="02 — Tech arsenal"/>
 
-## Tech Stack
+<table align="center">
+<tr><td align="right"><b>Languages</b></td><td><img src="https://skillicons.dev/icons?i=py,cpp,c,java,js,ts,html,css&theme=dark" height="44" alt="Python, C++, C, Java, JavaScript, TypeScript, HTML, CSS"/></td></tr>
+<tr><td align="right"><b>Frontend</b></td><td><img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,threejs,vue,flutter,figma&theme=dark" height="44" alt="React, Next.js, Tailwind CSS, Three.js, Vue, Flutter, Figma"/></td></tr>
+<tr><td align="right"><b>Backend&nbsp;&amp;&nbsp;Data</b></td><td><img src="https://skillicons.dev/icons?i=nodejs,express,flask,fastapi,mongodb,mysql,postgres,redis,firebase,supabase&theme=dark" height="44" alt="Node.js, Express, Flask, FastAPI, MongoDB, MySQL, PostgreSQL, Redis, Firebase, Supabase"/></td></tr>
+<tr><td align="right"><b>AI&nbsp;/&nbsp;ML</b></td><td><img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv,sklearn&theme=dark" height="44" alt="TensorFlow, PyTorch, OpenCV, scikit-learn"/> <img src="https://img.shields.io/badge/LangChain-0B0B10?style=for-the-badge&logo=langchain&logoColor=F2C46D" height="30" alt="LangChain"/> <img src="https://img.shields.io/badge/LLM%20APIs-0B0B10?style=for-the-badge&logo=openai&logoColor=F2C46D" height="30" alt="LLM APIs"/></td></tr>
+<tr><td align="right"><b>IoT&nbsp;&amp;&nbsp;Embedded</b></td><td><img src="https://skillicons.dev/icons?i=arduino&theme=dark" height="44" alt="Arduino"/> <img src="https://img.shields.io/badge/ESP32--C3-0B0B10?style=for-the-badge&logo=espressif&logoColor=F2C46D" height="30" alt="ESP32-C3"/> <img src="https://img.shields.io/badge/NEO--6M%20GPS-0B0B10?style=for-the-badge" height="30" alt="NEO-6M GPS"/> <img src="https://img.shields.io/badge/SIM800L%20GSM-0B0B10?style=for-the-badge" height="30" alt="SIM800L GSM"/> <img src="https://img.shields.io/badge/MPU6050-0B0B10?style=for-the-badge" height="30" alt="MPU6050"/></td></tr>
+<tr><td align="right"><b>Cloud&nbsp;&amp;&nbsp;Tooling</b></td><td><img src="https://skillicons.dev/icons?i=docker,aws,gcp,git,github,githubactions,vercel,postman,blender&theme=dark" height="44" alt="Docker, AWS, GCP, Git, GitHub, GitHub Actions, Vercel, Postman, Blender"/></td></tr>
+</table>
 
-| | |
-|---|---|
-| **Languages** | <img src="https://img.shields.io/badge/Python-23262B?style=flat-square&labelColor=15171A&logo=python&logoColor=C4C9D0" alt="Python"/> <img src="https://img.shields.io/badge/C%2B%2B-23262B?style=flat-square&labelColor=15171A&logo=cplusplus&logoColor=C4C9D0" alt="C++"/> <img src="https://img.shields.io/badge/C-23262B?style=flat-square&labelColor=15171A&logo=c&logoColor=C4C9D0" alt="C"/> <img src="https://img.shields.io/badge/Java-23262B?style=flat-square&labelColor=15171A&logo=openjdk&logoColor=C4C9D0" alt="Java"/> <img src="https://img.shields.io/badge/JavaScript-23262B?style=flat-square&labelColor=15171A&logo=javascript&logoColor=C4C9D0" alt="JavaScript"/> <img src="https://img.shields.io/badge/TypeScript-23262B?style=flat-square&labelColor=15171A&logo=typescript&logoColor=C4C9D0" alt="TypeScript"/> <img src="https://img.shields.io/badge/HTML-23262B?style=flat-square&labelColor=15171A&logo=html5&logoColor=C4C9D0" alt="HTML"/> <img src="https://img.shields.io/badge/CSS-23262B?style=flat-square&labelColor=15171A&logo=css3&logoColor=C4C9D0" alt="CSS"/> |
-| **Frontend** | <img src="https://img.shields.io/badge/React-23262B?style=flat-square&labelColor=15171A&logo=react&logoColor=C4C9D0" alt="React"/> <img src="https://img.shields.io/badge/Next.js-23262B?style=flat-square&labelColor=15171A&logo=nextdotjs&logoColor=C4C9D0" alt="Next.js"/> <img src="https://img.shields.io/badge/Tailwind%20CSS-23262B?style=flat-square&labelColor=15171A&logo=tailwindcss&logoColor=C4C9D0" alt="Tailwind CSS"/> <img src="https://img.shields.io/badge/Three.js-23262B?style=flat-square&labelColor=15171A&logo=threedotjs&logoColor=C4C9D0" alt="Three.js"/> <img src="https://img.shields.io/badge/Vue-23262B?style=flat-square&labelColor=15171A&logo=vuedotjs&logoColor=C4C9D0" alt="Vue"/> <img src="https://img.shields.io/badge/Flutter-23262B?style=flat-square&labelColor=15171A&logo=flutter&logoColor=C4C9D0" alt="Flutter"/> <img src="https://img.shields.io/badge/Figma-23262B?style=flat-square&labelColor=15171A&logo=figma&logoColor=C4C9D0" alt="Figma"/> |
-| **Backend & Data** | <img src="https://img.shields.io/badge/Node.js-23262B?style=flat-square&labelColor=15171A&logo=nodedotjs&logoColor=C4C9D0" alt="Node.js"/> <img src="https://img.shields.io/badge/Express-23262B?style=flat-square&labelColor=15171A&logo=express&logoColor=C4C9D0" alt="Express"/> <img src="https://img.shields.io/badge/Flask-23262B?style=flat-square&labelColor=15171A&logo=flask&logoColor=C4C9D0" alt="Flask"/> <img src="https://img.shields.io/badge/FastAPI-23262B?style=flat-square&labelColor=15171A&logo=fastapi&logoColor=C4C9D0" alt="FastAPI"/> <img src="https://img.shields.io/badge/MongoDB-23262B?style=flat-square&labelColor=15171A&logo=mongodb&logoColor=C4C9D0" alt="MongoDB"/> <img src="https://img.shields.io/badge/MySQL-23262B?style=flat-square&labelColor=15171A&logo=mysql&logoColor=C4C9D0" alt="MySQL"/> <img src="https://img.shields.io/badge/PostgreSQL-23262B?style=flat-square&labelColor=15171A&logo=postgresql&logoColor=C4C9D0" alt="PostgreSQL"/> <img src="https://img.shields.io/badge/Redis-23262B?style=flat-square&labelColor=15171A&logo=redis&logoColor=C4C9D0" alt="Redis"/> <img src="https://img.shields.io/badge/Firebase-23262B?style=flat-square&labelColor=15171A&logo=firebase&logoColor=C4C9D0" alt="Firebase"/> <img src="https://img.shields.io/badge/Supabase-23262B?style=flat-square&labelColor=15171A&logo=supabase&logoColor=C4C9D0" alt="Supabase"/> |
-| **AI / ML** | <img src="https://img.shields.io/badge/TensorFlow-23262B?style=flat-square&labelColor=15171A&logo=tensorflow&logoColor=C4C9D0" alt="TensorFlow"/> <img src="https://img.shields.io/badge/PyTorch-23262B?style=flat-square&labelColor=15171A&logo=pytorch&logoColor=C4C9D0" alt="PyTorch"/> <img src="https://img.shields.io/badge/OpenCV-23262B?style=flat-square&labelColor=15171A&logo=opencv&logoColor=C4C9D0" alt="OpenCV"/> <img src="https://img.shields.io/badge/scikit--learn-23262B?style=flat-square&labelColor=15171A&logo=scikitlearn&logoColor=C4C9D0" alt="scikit-learn"/> <img src="https://img.shields.io/badge/LLM%20APIs%20%2F%20LangChain-23262B?style=flat-square&labelColor=15171A&logo=langchain&logoColor=C4C9D0" alt="LLM APIs / LangChain"/> |
-| **IoT & Embedded** | <img src="https://img.shields.io/badge/Arduino-23262B?style=flat-square&labelColor=15171A&logo=arduino&logoColor=C4C9D0" alt="Arduino"/> <img src="https://img.shields.io/badge/ESP32--C3-23262B?style=flat-square&labelColor=15171A&logo=espressif&logoColor=C4C9D0" alt="ESP32-C3"/> <img src="https://img.shields.io/badge/NEO--6M%20GPS-23262B?style=flat-square&labelColor=15171A" alt="NEO-6M GPS"/> <img src="https://img.shields.io/badge/SIM800L%20GSM-23262B?style=flat-square&labelColor=15171A" alt="SIM800L GSM"/> |
-| **Cloud & Tooling** | <img src="https://img.shields.io/badge/Docker-23262B?style=flat-square&labelColor=15171A&logo=docker&logoColor=C4C9D0" alt="Docker"/> <img src="https://img.shields.io/badge/AWS-23262B?style=flat-square&labelColor=15171A&logo=amazonaws&logoColor=C4C9D0" alt="AWS"/> <img src="https://img.shields.io/badge/GCP-23262B?style=flat-square&labelColor=15171A&logo=googlecloud&logoColor=C4C9D0" alt="GCP"/> <img src="https://img.shields.io/badge/Git-23262B?style=flat-square&labelColor=15171A&logo=git&logoColor=C4C9D0" alt="Git"/> <img src="https://img.shields.io/badge/GitHub-23262B?style=flat-square&labelColor=15171A&logo=github&logoColor=C4C9D0" alt="GitHub"/> <img src="https://img.shields.io/badge/GitHub%20Actions-23262B?style=flat-square&labelColor=15171A&logo=githubactions&logoColor=C4C9D0" alt="GitHub Actions"/> <img src="https://img.shields.io/badge/Vercel-23262B?style=flat-square&labelColor=15171A&logo=vercel&logoColor=C4C9D0" alt="Vercel"/> <img src="https://img.shields.io/badge/Postman-23262B?style=flat-square&labelColor=15171A&logo=postman&logoColor=C4C9D0" alt="Postman"/> <img src="https://img.shields.io/badge/Blender-23262B?style=flat-square&labelColor=15171A&logo=blender&logoColor=C4C9D0" alt="Blender"/> |
+<img src="assets/sections/03-expertise.svg" width="100%" alt="03 — AI / ML expertise"/>
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+| | Domain | What I actually work with |
+|:---:|---|---|
+| 👁️ | **Computer Vision** | CNNs, transfer learning (ResNet18, MobileNetV2), cross-modal retrieval, YOLOv8, OpenCV pipelines |
+| 🧬 | **Deep Learning** | DualEncoder architectures, contrastive learning (InfoNCE), embedding spaces, PyTorch / TensorFlow |
+| 🔎 | **Retrieval Systems** | FAISS similarity search, shared embedding spaces, multi-sensor remote-sensing retrieval |
+| 💬 | **NLP & LLM Systems** | RAG pipelines, LangChain agent orchestration, prompt engineering, LLM-powered apps |
+| 📈 | **Classical ML** | scikit-learn, XGBoost, regression / classification, time-series forecasting |
+| 📡 | **IoT & Embedded AI** | Sensor fusion (GPS / GSM / IMU), on-device logic, real-time alerting on ESP32-class hardware |
+| 🚢 | **MLOps & Deployment** | FastAPI / Flask model serving, Docker, GPU-accelerated training on Colab |
 
-## AI / ML Expertise
+<img src="assets/sections/04-projects.svg" width="100%" alt="04 — Featured builds"/>
 
 <div align="center">
 
-| Domain | Level | Details |
-|---|:---:|---|
-| **Computer Vision** | ▰▰▰▰▰ | CNNs, transfer learning (ResNet18, MobileNetV2), cross-modal retrieval, YOLOv8, OpenCV pipelines |
-| **Deep Learning** | ▰▰▰▰▰ | DualEncoder architectures, contrastive learning (InfoNCE), embedding spaces, PyTorch / TensorFlow |
-| **Retrieval Systems** | ▰▰▰▰▰ | FAISS similarity search, shared embedding spaces, multi-sensor remote sensing retrieval |
-| **NLP & LLM Systems** | ▰▰▰▰▱ | RAG pipelines, LangChain agent orchestration, prompt engineering, LLM-powered applications |
-| **Classical ML** | ▰▰▰▰▱ | Scikit-learn, XGBoost, regression / classification, time-series forecasting |
-| **IoT & Embedded AI** | ▰▰▰▰▱ | Sensor fusion (GPS / GSM / IMU), on-device logic, real-time alerting on ESP32-class hardware |
-| **MLOps & Deployment** | ▰▰▰▰▱ | FastAPI / Flask model serving, Docker containerization, GPU-accelerated training on Colab |
+<a href="https://github.com/Madhan310301/isro-bah"><img src="assets/projects/satbridge.svg" width="49%" alt="SatBridge — cross-modal SAR/optical satellite image retrieval. ResNet18 DualEncoder + InfoNCE, FAISS search, FastAPI. Trained on ~75,724 SEN1-2 pairs. ISRO BAH 2026."/></a>
+<a href="https://github.com/Madhan310301/safepathAI"><img src="assets/projects/safepathai.svg" width="49%" alt="SafePathAI — IoT child-safety wearable built in 24 hours: GPS, fall detection, GSM SOS without data, parent RBAC dashboard. Genesis Hackathon 2026: Overall 2nd + Domain 1st."/></a>
+<a href="https://github.com/Madhan310301/RM-App"><img src="assets/projects/rm-online.svg" width="49%" alt="RM Online — pharmacy catalog, ordering and live order tracking for a real client, Raghavendra Medicals."/></a>
+<img src="assets/projects/healai.svg" width="49%" alt="HealAI — decentralised cloud-edge IoT health monitoring with predictive alerts. ~25% lower API latency vs cloud-only."/>
 
 </div>
 
-<img src="assets/divider.svg" width="100%" alt=""/>
-
-## Featured Projects
-
-| Project | What it does | Stack | Outcome |
-|---|---|---|---|
-| **SatBridge** | Cross-modal SAR / optical satellite image retrieval. A ResNet18 DualEncoder with InfoNCE loss projects both modalities into a shared 256-dim space for FAISS nearest-neighbour search | PyTorch, ResNet18, FAISS, FastAPI, Uvicorn, Next.js | Trained on ~75,724 image pairs (Spring SEN1-2). ISRO Bharatiya Antariksh Hackathon 2026 entry. *Private team repo* |
-| **SafePathAI** | IoT child-safety wearable: GPS tracking, fall / motion detection and GSM emergency SMS that works without data connectivity. Parent-only RBAC dashboard and a Blender-rendered pitch | ESP32C3, NEO-6M, MPU6050, SIM800L, React, TypeScript, Supabase, Blender | Genesis Hackathon 2026: **Overall 2nd Prize** and **Domain-Wise 1st Prize**. [Profile](https://github.com/Madhan310301) |
-| **RM Online App** | Pharmacy catalog, ordering and order tracking for a real client, Raghavendra Medicals | React / Next.js, Node.js, Express, MongoDB, payment gateway | Real client delivery, actively used by the business |
-| **HealAI** | Decentralized cloud-edge framework for real-time IoT health monitoring with predictive alerts | React, Node.js, Express, MongoDB, Python | ~25% lower API latency vs. a cloud-only baseline |
-
 <details>
-<summary><b>More projects</b> (click to expand)</summary>
+<summary><b>🧪 More from the lab — 18 more builds</b> (click to expand)</summary>
 <br/>
 
-| Project | What it does | Stack | Result |
-|---|---|---|---|
-| **AgriGrade** | CNN pipeline that grades tender coconuts and turmeric by visual quality markers | TensorFlow / Keras, OpenCV, Flask | ~90% grade-prediction accuracy |
-| **PredMaintain** | Machine health scoring from sensor data, flagging anomalies before failure | Scikit-learn, XGBoost, TensorFlow (LSTM), pandas | ~20% less simulated downtime vs. reactive baseline |
-| **CivicPulse** | Hyperlocal civic issue reporting. Gemini 1.5 Flash classifies and prioritizes photo + location reports for routing. [Profile](https://github.com/Madhan310301) | Next.js 14, Gemini 1.5 Flash, Firebase, Cloud Run | Solo build in ~1 week for Vibe2Ship (CodingNinjas) |
-| **SarvaJeevaID** | Concept platform giving every citizen a lifelong ID unifying health, education, employment and welfare records, with offline-first QR access | React 18, TypeScript, Node.js, Express, PostgreSQL, Redis, Supabase, AWS S3 | Technical blueprint |
-| **DocuAI** | AI document reader with OCR and RAG-based Q&A over PDFs | Python, PyMuPDF, LangChain, GPT-4, FastAPI | n/a |
-| **NexusAI** | Personal AI assistant with voice, scheduling and task automation | Python, LangChain, GPT-4, Whisper, FastAPI | n/a |
-| **NutriLensAI** | Photo-based calorie and macro estimator | PyTorch, CNN, Nutrition API, FastAPI | n/a |
-| **NeuroDot** | Camera-based Braille language detector, no external API | Python, OpenCV, custom CNN, pyttsx3 | n/a |
-| **FinTech** | AI financial coach that grades financial health and recommends savings / investment moves | Scikit-learn, XGBoost, NLP transformers, Flask | n/a |
-| **MemoAI** | AI diary companion that expands short notes and voice snippets into journal entries in your own tone | GPT-based LLM, Whisper, Flask, Next.js | n/a |
-| **HabiAI** | Habit tracker with streak analytics and adaptive reminders | React Native, Node.js, MongoDB, Scikit-learn, FCM | n/a |
-| **RenoAI** | Conversational agent for home renovation: cost estimates, materials, mood boards | Next.js, LangChain, GPT-4, Firebase | n/a |
-| **DrakoZu** | Custom printed T-shirt store with a live design canvas and fulfillment dashboard | React, Node.js, Express, MongoDB, Cloudinary, Razorpay | n/a |
-| **People Watcher** | Crowd density estimation and anomaly detection for public-safety monitoring | OpenCV, YOLOv8, DeepSORT, Flask | n/a |
-| **AMH Hostel App** | Hostel bed booking with online fee payment and an admin occupancy panel | React, Node.js, Express, MySQL, Razorpay, JWT | n/a |
+| Project | What it does | Stack |
+|---|---|---|
+| [**AgriGrade**](https://github.com/Madhan310301/AgriGradeAI) | CNN pipeline grading tender coconuts & turmeric by visual quality — **~90% grade accuracy** | TensorFlow / Keras, OpenCV, Flask |
+| [**PredMaintain**](https://github.com/Madhan310301/PredMaintain) | Machine-health scoring from sensor data, flags anomalies before failure — **~20% less simulated downtime** | scikit-learn, XGBoost, LSTM, pandas |
+| [**CivicPulse**](https://github.com/Madhan310301/CivicPulse) | Hyperlocal civic issue reporting; Gemini classifies & prioritises photo + location reports — **solo build in ~1 week** for Vibe2Ship | Next.js 14, Gemini 1.5 Flash, Firebase, Cloud Run |
+| [**Drishti**](https://github.com/Madhan310301/Drishti) | Predictive command console for policing: DBSCAN hotspots, Isolation-Forest alerts, SHAP risk scoring, patrol simulator | Python, scikit-learn, SHAP, PuLP |
+| [**CrashGuardAI**](https://github.com/Madhan310301/CrashGaurdAI) | Offline-first crash-detection device with multi-sensor validation, GSM SMS alerts & live dashboard — built for CIH 2026 | ESP32-C3, Arduino Mega, Supabase |
+| [**Shakthi Dental**](https://github.com/Madhan310301/DentalClinicWeb) | Clinic website with doctor profiles, WhatsApp booking & a staff portal with audit logs and exports | React, Tailwind, Vite, Supabase |
+| [**People Watcher**](https://github.com/Madhan310301/People-Watcher) | Crowd-density estimation & anomaly detection for public-safety monitoring | OpenCV, YOLOv8, DeepSORT, Flask |
+| [**DocuAI**](https://github.com/Madhan310301/Docu-AI) | AI document reader: OCR + RAG-based Q&A over PDFs | Python, PyMuPDF, LangChain, GPT-4, FastAPI |
+| [**NexusAI**](https://github.com/Madhan310301/NexusAI) | Personal AI assistant with voice, scheduling & task automation | Python, LangChain, GPT-4, Whisper, FastAPI |
+| [**MemoAI**](https://github.com/Madhan310301/DiaryAlchemist) | AI diary companion that expands notes & voice snippets into entries in your own tone | GPT-based LLM, Whisper, Flask, Next.js |
+| [**FinTech Coach**](https://github.com/Madhan310301/Auditly) | Grades financial health and recommends savings / investment moves | scikit-learn, XGBoost, NLP transformers, Flask |
+| [**RenoAI**](https://github.com/Madhan310301/RenoAI) | Conversational home-renovation agent: cost estimates, materials, mood boards | Next.js, LangChain, GPT-4, Firebase |
+| [**NutriLensAI**](https://github.com/Madhan310301/NutriLensAI) | Photo-based calorie & macro estimator | PyTorch, CNN, Nutrition API, FastAPI |
+| [**HabiAI**](https://github.com/Madhan310301/Habit_Tracker) | Habit tracker with streak analytics & adaptive reminders | React Native, Node.js, MongoDB, scikit-learn, FCM |
+| [**DrakoZu**](https://github.com/Madhan310301/Drakozu) | Custom-printed T-shirt store with a live design canvas & fulfilment dashboard | React, Node.js, MongoDB, Cloudinary, Razorpay |
+| [**SarvaJeevaID**](https://github.com/Madhan310301/SarvaJeevaID) | Concept blueprint: one lifelong citizen ID unifying health, education & welfare records, offline-first QR | React 18, TypeScript, Node.js, PostgreSQL, Redis |
+| **NeuroDot** | Camera-based Braille detector — no external API | Python, OpenCV, custom CNN, pyttsx3 |
+| **AMH Hostel App** | Hostel bed booking with online fee payment & admin occupancy panel | React, Node.js, Express, MySQL, Razorpay, JWT |
 
 </details>
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+<img src="assets/sections/05-journey.svg" width="100%" alt="05 — The journey"/>
 
-## Experience & Leadership
+<img src="assets/timeline.svg" width="100%" alt="Journey: 2024 Event Coordinator at BIHER; 2025 Google Student Ambassador (GID 3150); 2025 HCLTech Campus Ambassador; 2026 Lead Builder at Genesis Hackathon (2nd Overall + Domain 1st); 2026 ML & Backend Engineer, ISRO BAH Team SatBridge"/>
 
-**Lead Builder & Presenter, Genesis Hackathon 2026** | SRMEEC, Chennai | 2026
+<details>
+<summary><b>📜 Full experience log</b> (click to expand)</summary>
+<br/>
+
+**🏆 Lead Builder & Presenter — Genesis Hackathon 2026** · SRMEEC, Chennai
 Designed, built and pitched SafePathAI inside a 24-hour window, from hardware bring-up to a Shark-Tank-style investor pitch.
-- Built the GPS + fall-detection + GSM emergency-alert pipeline on ESP32C3
+- Built the GPS + fall-detection + GSM emergency-alert pipeline on ESP32-C3
 - Shipped a parent-only RBAC web dashboard alongside the hardware
 - Produced a Blender 3D product animation for the pitch
 - Won **Overall 2nd Prize** and **Domain-Wise 1st Prize**
 
-**ML Engineer & Backend Developer, Team SatBridge** | ISRO Bharatiya Antariksh Hackathon | 2026
+**🛰️ ML Engineer & Backend Developer — Team SatBridge** · ISRO Bharatiya Antariksh Hackathon 2026
 Led ML and backend architecture for cross-modal satellite image retrieval, from dataset engineering to API deployment.
-- Architected a DualEncoder contrastive-learning pipeline for SAR-optical retrieval
+- Architected a DualEncoder contrastive-learning pipeline for SAR–optical retrieval
 - Diagnosed and fixed data-pipeline bugs that affected training integrity
 - Built a FastAPI + Uvicorn backend serving FAISS similarity search
 - Reported honest, unembellished metrics over inflated demo numbers
 
-**Event Coordinator** | BIHER, Chennai | 2024 to present
+**🎪 Event Coordinator** · BIHER, Chennai · 2024 → present
 - Planned and ran technical workshops and inter-batch events across the CSE cohort
-- Handled logistics, communication and participation drives; maintained attendance and documentation for the CSE batch (U24CS)
+- Handled logistics, communication and participation drives; maintained attendance & documentation for the CSE batch (U24CS)
 
-**Google Student Ambassador** | Google Developer Program, GID 3150 | 2025 to present
-- Organized campus technical events and community programs
-- Built automated certificate-generation pipelines for event participants
+**🌐 Google Student Ambassador** · Google Developer Program, GID 3150 · 2025 → present
+- Organised campus technical events and community programmes
+- Built automated [certificate-generation pipelines](https://github.com/Madhan310301/Certificate_Generator) for event participants
 
-**Campus Ambassador** | HCLTech | 2025 to present
-- Bridged HCLTech's campus initiatives with student technical communities and supported outreach programs at BIHER
+**🤝 Campus Ambassador** · HCLTech · 2025 → present
+- Bridged HCLTech's campus initiatives with student tech communities and supported outreach at BIHER
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+</details>
 
-## Achievements
-
-<div align="center">
-
-| Recognition | Details |
-|---|---|
-| **Overall 2nd Prize** | Genesis Hackathon 2026, SafePathAI (built in 24 hours) |
-| **Domain-Wise 1st Prize** | Genesis Hackathon 2026, SafePathAI |
-| **ISRO BAH 2026 Entry** | Team SatBridge, cross-modal satellite retrieval |
-| **Google Student Ambassador** | GID 3150 |
-| **HCLTech Campus Ambassador** | Active program member |
-| **CGPA 9.5 / 10** | B.Tech CSE, BIHER Chennai (2024 to 2028) |
-| **~90% model accuracy** | CNN grading pipeline, AgriGrade |
-| **~25% API latency reduction** | Cloud-edge healthcare framework, HealAI |
-| **Real client delivery** | RM Online App, live for Raghavendra Medicals |
-| **28+ end-to-end projects** | AI/ML, IoT, full-stack and product engineering |
-
-</div>
-
-<img src="assets/divider.svg" width="100%" alt=""/>
-
-## Education & Certifications
+<img src="assets/sections/06-credentials.svg" width="100%" alt="06 — Credentials"/>
 
 <div align="center">
 
-| Degree | Institution | Year | Score |
-|---|---|---|---|
-| **B.Tech, Computer Science Engineering** | Bharath Institute of Higher Education and Research (BIHER), Chennai | 2024 to 2028 (expected) | **CGPA 9.5 / 10** |
+| 🎓 Degree | Institution | Year | Score |
+|---|---|:---:|:---:|
+| **B.Tech, Computer Science Engineering** | Bharath Institute of Higher Education and Research (BIHER), Chennai | 2024&nbsp;→&nbsp;2028 | **CGPA&nbsp;9.5&nbsp;/&nbsp;10** |
 | Higher Secondary Certificate (HSC) | Dawn Shikshalaya Public School | 2024 | **91.80%** |
 | Secondary School Leaving Certificate (SSLC) | Dawn Shikshalaya Public School | 2022 | **86.80%** |
 
-<br/>
-
-<img src="https://img.shields.io/badge/AWS%20Cloud%20Practitioner-2B2F34?style=for-the-badge&labelColor=0E0F11&logo=amazonaws&logoColor=E6E8EB" alt="AWS Cloud Practitioner"/>
-<img src="https://img.shields.io/badge/NPTEL:%20Introduction%20to%20IoT-2B2F34?style=for-the-badge&labelColor=0E0F11" alt="NPTEL: Introduction to IoT"/>
-<img src="https://img.shields.io/badge/Cisco:%20Networking%20Basics-2B2F34?style=for-the-badge&labelColor=0E0F11&logo=cisco&logoColor=E6E8EB" alt="Cisco: Networking Basics"/>
+<img src="https://img.shields.io/badge/AWS%20Cloud%20Practitioner-0B0B10?style=for-the-badge&logo=amazonaws&logoColor=F2C46D" alt="AWS Cloud Practitioner"/>
+<img src="https://img.shields.io/badge/NPTEL%20·%20Introduction%20to%20IoT-0B0B10?style=for-the-badge&logo=bookstack&logoColor=F2C46D" alt="NPTEL: Introduction to IoT"/>
+<img src="https://img.shields.io/badge/Cisco%20·%20Networking%20Basics-0B0B10?style=for-the-badge&logo=cisco&logoColor=F2C46D" alt="Cisco: Networking Basics"/>
 
 </div>
 
-<img src="assets/divider.svg" width="100%" alt=""/>
-
-## Coding Profiles
+<img src="assets/sections/07-telemetry.svg" width="100%" alt="07 — GitHub telemetry"/>
 
 <div align="center">
 
-<a href="https://leetcode.com/madhankumartbharathuniv"><img src="https://img.shields.io/badge/LeetCode-2B2F34?style=for-the-badge&logo=leetcode&logoColor=E6E8EB&labelColor=0E0F11" alt="LeetCode"/></a> <a href="https://www.geeksforgeeks.org/profile/madhankumart"><img src="https://img.shields.io/badge/GeeksforGeeks-2B2F34?style=for-the-badge&logo=geeksforgeeks&logoColor=E6E8EB&labelColor=0E0F11" alt="GeeksforGeeks"/></a> <a href="https://www.hackerrank.com/profile/madhankumartbha1"><img src="https://img.shields.io/badge/HackerRank-2B2F34?style=for-the-badge&logo=hackerrank&logoColor=E6E8EB&labelColor=0E0F11" alt="HackerRank"/></a> <a href="https://www.codechef.com/users/madhankumart"><img src="https://img.shields.io/badge/CodeChef-2B2F34?style=for-the-badge&logo=codechef&logoColor=E6E8EB&labelColor=0E0F11" alt="CodeChef"/></a> <a href="https://hack2skill.com/"><img src="https://img.shields.io/badge/Hack2Skill-2B2F34?style=for-the-badge&logo=hack2skill&logoColor=E6E8EB&labelColor=0E0F11" alt="Hack2Skill"/></a>
+<a href="https://leetcode.com/madhankumartbharathuniv"><img src="https://img.shields.io/badge/LeetCode-0B0B10?style=for-the-badge&logo=leetcode&logoColor=F2C46D" alt="LeetCode"/></a>
+<a href="https://www.geeksforgeeks.org/profile/madhankumart"><img src="https://img.shields.io/badge/GeeksforGeeks-0B0B10?style=for-the-badge&logo=geeksforgeeks&logoColor=F2C46D" alt="GeeksforGeeks"/></a>
+<a href="https://www.hackerrank.com/profile/madhankumartbha1"><img src="https://img.shields.io/badge/HackerRank-0B0B10?style=for-the-badge&logo=hackerrank&logoColor=F2C46D" alt="HackerRank"/></a>
+<a href="https://www.codechef.com/users/madhankumart"><img src="https://img.shields.io/badge/CodeChef-0B0B10?style=for-the-badge&logo=codechef&logoColor=F2C46D" alt="CodeChef"/></a>
+<a href="https://hack2skill.com/"><img src="https://img.shields.io/badge/Hack2Skill-0B0B10?style=for-the-badge&logo=hackthebox&logoColor=F2C46D" alt="Hack2Skill"/></a>
+
+<br/><br/>
+
+<img src="profile-summary-card-output/great_gatsby/0-profile-details.svg" width="100%" alt="Profile details"/>
+<img src="profile-summary-card-output/great_gatsby/1-repos-per-language.svg" width="32.5%" alt="Repos per language"/>
+<img src="profile-summary-card-output/great_gatsby/2-most-commit-language.svg" width="32.5%" alt="Most commit language"/>
+<img src="profile-summary-card-output/great_gatsby/4-productive-time.svg" width="32.5%" alt="Productive time"/>
+
+<img src="https://streak-stats.demolab.com/?user=Madhan310301&hide_border=true&border_radius=24&background=0B0B10&ring=F2C46D&fire=FF3D9A&currStreakLabel=F2C46D&currStreakNum=F6F1E7&sideNums=F6F1E7&sideLabels=A39E95&dates=6E6A64&stroke=2A2418" width="720" alt="GitHub streak"/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Madhan310301/Madhan310301/output/snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Madhan310301/Madhan310301/output/snake-light.svg"/>
+  <img src="https://raw.githubusercontent.com/Madhan310301/Madhan310301/output/snake-dark.svg" width="100%" alt="Contribution snake eating my GitHub contribution graph"/>
+</picture>
 
 </div>
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+<img src="assets/sections/08-now.svg" width="100%" alt="08 — Now loading"/>
 
-## GitHub Activity
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Madhan310301&show_icons=true&hide_border=true&bg_color=0E0F11&title_color=F5F6F7&text_color=C4C9D0&icon_color=9AA1AA" width="49%" alt="GitHub stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Madhan310301&layout=compact&hide_border=true&bg_color=0E0F11&title_color=F5F6F7&text_color=C4C9D0&langs_count=8" width="49%" alt="Top languages"/>
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com/?user=Madhan310301&theme=dark&hide_border=true&background=0E0F11&ring=9AA1AA&fire=C4C9D0&currStreakLabel=C4C9D0&currStreakNum=F5F6F7&sideNums=F5F6F7&sideLabels=9AA1AA&dates=6B7280&stroke=2B2F34" width="720" alt="GitHub streak"/>
-
-<br/><br/>
-
-<img src="https://raw.githubusercontent.com/Madhan310301/Madhan310301/main/profile-summary-card-output/github_dark/0-profile-details.svg" width="100%" alt="Profile Details"/>
+<img src="assets/terminal.svg" width="100%" alt="whoami: Madhan Kumar T. Learning: agentic AI, RAG, reasoning models, contrastive learning. Levelling up: system design at scale, product strategy, startup scaling. Building: portfolio v2 (Next.js + R3F), scalable AI systems. Exploring: TinyML on ESP32, LLM evals, Supabase RLS + JWT auth. Open to: internships, freelance, paid projects, startup roles."/>
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/Madhan310301/Madhan310301/main/profile-summary-card-output/github_dark/1-repos-per-language.svg" width="49%" alt="Repos per Language"/>
-<img src="https://raw.githubusercontent.com/Madhan310301/Madhan310301/main/profile-summary-card-output/github_dark/2-most-commit-language.svg" width="49%" alt="Most Commit Language"/>
-
-<br/>
-
-<img src="https://raw.githubusercontent.com/Madhan310301/Madhan310301/main/profile-summary-card-output/github_dark/3-stats.svg" width="49%" alt="Stats"/>
-<img src="https://raw.githubusercontent.com/Madhan310301/Madhan310301/main/profile-summary-card-output/github_dark/4-productive-time.svg" width="49%" alt="Productive Time"/>
-
-<br/><br/>
-
-<img src="https://ghchart.rshah.org/9AA1AA/Madhan310301" width="100%" alt="GitHub contribution heatmap"/>
-
-</div>
-
-<img src="assets/divider.svg" width="100%" alt=""/>
-
-## Current Focus
-
-```yaml
-Learning & Mastering:
-  - Artificial Intelligence (Advanced Level: Agentic Systems, RAG, Reasoning Models)
-  - Deep Learning (DualEncoder Architectures, Contrastive Learning, Multi-Sensor CV)
-  - Business Management & Strategy (Product Engineering, Startup Scaling, Unit Economics)
-  - Advanced Money & Time Management (High-Leverage Prioritization, Capital Efficiency, Discipline)
-  - System Design & Distributed Computing at Scale
-
-Building:
-  - Career Foundation (Technical depth, engineering leadership & product execution)
-  - Scalable Architectures & Solutions for Complex AI Problems
-  - Personal Portfolio v2: Next.js + React Three Fiber
-
-Exploring:
-  - TinyML / Edge AI (ESP32-class on-device inference)
-  - LLM Evaluation Frameworks & Hallucination Mitigation
-  - RBAC & Auth Architecture (Supabase RLS, JWT flows)
-
-Open To:
-  - Internship Opportunities
-  - Freelancing & Technical Consulting
-  - Paid Projects
-  - High-Growth Startup Roles
-```
-
-<img src="assets/divider.svg" width="100%" alt=""/>
-
-## Connect
-
 <div align="center">
 
-<a href="https://madhankumart.in"><img src="https://img.shields.io/badge/Portfolio-2B2F34?style=for-the-badge&logo=vercel&logoColor=E6E8EB&labelColor=0E0F11" alt="Portfolio"/></a> <a href="https://linkedin.com/in/madhankumart"><img src="https://img.shields.io/badge/LinkedIn-2B2F34?style=for-the-badge&logo=linkedin&logoColor=E6E8EB&labelColor=0E0F11" alt="LinkedIn"/></a> <a href="mailto:madhankumartbharathuniv@gmail.com"><img src="https://img.shields.io/badge/Email-2B2F34?style=for-the-badge&logo=gmail&logoColor=E6E8EB&labelColor=0E0F11" alt="Email"/></a> <a href="https://github.com/Madhan310301"><img src="https://img.shields.io/badge/GitHub-2B2F34?style=for-the-badge&logo=github&logoColor=E6E8EB&labelColor=0E0F11" alt="GitHub"/></a>
+<img src="assets/footer.svg" width="100%" alt="Let's build something real. Honest metrics, real systems, shipped — not just demoed."/>
 
 <br/><br/>
 
-*"Build systems that are honest about what they can do, not systems that just look good in a demo."*
-
-<img src="assets/footer.svg" width="100%" alt=""/>
+<a href="https://madhankumart.in"><img src="assets/buttons/portfolio.svg" height="44" alt="Portfolio"/></a>
+<a href="https://linkedin.com/in/madhankumart"><img src="assets/buttons/linkedin.svg" height="44" alt="LinkedIn"/></a>
+<a href="mailto:madhankumartbharathuniv@gmail.com"><img src="assets/buttons/email.svg" height="44" alt="Email"/></a>
+<a href="https://github.com/Madhan310301?tab=repositories"><img src="assets/buttons/github.svg" height="44" alt="GitHub repositories"/></a>
 
 </div>

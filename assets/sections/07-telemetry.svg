@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="120" viewBox="0 0 1200 120" role="img" aria-label="07 — GITHUB TELEMETRY" fill="none">
+<title>07 — GITHUB TELEMETRY</title>
+<style>
+.sans{font-family:'Segoe UI','SF Pro Display',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Inter,Arial,sans-serif}
+.serif{font-family:'Playfair Display','Didot','Bodoni 72','Bodoni MT',Georgia,'Times New Roman',serif}
+.mono{font-family:'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'Courier New',monospace}
+.fu{opacity:0;animation:fu 1s cubic-bezier(.2,.8,.2,1) forwards}
+.fi{opacity:0;animation:fi 1.2s ease forwards}
+@keyframes fu{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fi{from{opacity:0}to{opacity:1}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.fu,.fi{opacity:1}}
+</style>
+
+<defs>
+
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#FFF1C9"/>
+  <stop offset=".38" stop-color="#F2C46D"/>
+  <stop offset=".72" stop-color="#C8922E"/>
+  <stop offset="1" stop-color="#FFE3A3"/>
+</linearGradient>
+<linearGradient id="goldH" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#C8922E"/>
+  <stop offset=".5" stop-color="#FFF1C9"/>
+  <stop offset="1" stop-color="#C8922E"/>
+</linearGradient>
+<linearGradient id="holo" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#22E4FF"/>
+  <stop offset=".35" stop-color="#9B5CFF"/>
+  <stop offset=".7" stop-color="#FF3D9A"/>
+  <stop offset="1" stop-color="#F2C46D"/>
+</linearGradient>
+<linearGradient id="sh" gradientUnits="userSpaceOnUse" x1="-60" y1="0" x2="200" y2="0">
+  <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+  <stop offset=".5" stop-color="#fff" stop-opacity=".85"/>
+  <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  <animate attributeName="x1" values="-60;712" dur="4.5s" begin="0.8s" repeatCount="indefinite"/>
+  <animate attributeName="x2" values="200;972" dur="4.5s" begin="0.8s" repeatCount="indefinite"/>
+</linearGradient>
+<clipPath id="f"><path d="M23,1 H1177 A22,22 0 0 1 1199,23 V97 A22,22 0 0 1 1177,119 H23 A22,22 0 0 1 1,97 V23 A22,22 0 0 1 23,1 Z"/></clipPath>
+<filter id="b" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="30"/></filter>
+<linearGradient id="ln" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F2C46D" stop-opacity=".5"/><stop offset="1" stop-color="#F2C46D" stop-opacity=".05"/></linearGradient>
+<radialGradient id="pulse"><stop offset="0" stop-color="#FFF1C9"/><stop offset="1" stop-color="#F2C46D" stop-opacity="0"/></radialGradient>
+</defs>
+<g clip-path="url(#f)">
+  <rect width="1200" height="120" fill="#0B0B10"/>
+  <g filter="url(#b)">
+    <ellipse cx="80" cy="60" rx="120" ry="50" fill="#C8922E" opacity=".35"><animate attributeName="cx" values="80;180;80" dur="9s" repeatCount="indefinite"/></ellipse>
+    <ellipse cx="1080" cy="70" rx="160" ry="50" fill="#9B5CFF" opacity=".3"><animate attributeName="cx" values="1080;960;1080" dur="11s" repeatCount="indefinite"/></ellipse>
+  </g>
+  <g opacity="0"><path d="M656.2,54.6 Q656.902,57.798 660.1,58.5 Q656.902,59.202 656.2,62.4 Q655.498,59.202 652.3000000000001,58.5 Q655.498,57.798 656.2,54.6 Z" fill="#ffffff"/><animate attributeName="opacity" values="0;1;0" dur="3.98s" begin="3.07s" repeatCount="indefinite"/></g><g opacity="0"><path d="M1014.1,30.1 Q1014.6220000000001,32.478 1017,33 Q1014.6220000000001,33.522 1014.1,35.9 Q1013.578,33.522 1011.2,33 Q1013.578,32.478 1014.1,30.1 Z" fill="#F2C46D"/><animate attributeName="opacity" values="0;1;0" dur="4.31s" begin="0.27s" repeatCount="indefinite"/></g><g opacity="0"><path d="M666.3,66.1 Q667.002,69.298 670.1999999999999,70 Q667.002,70.702 666.3,73.9 Q665.598,70.702 662.4,70 Q665.598,69.298 666.3,66.1 Z" fill="#F2C46D"/><animate attributeName="opacity" values="0;1;0" dur="5.34s" begin="2.90s" repeatCount="indefinite"/></g><g opacity="0"><path d="M932.4,65.39999999999999 Q933.462,70.238 938.3,71.3 Q933.462,72.362 932.4,77.2 Q931.338,72.362 926.5,71.3 Q931.338,70.238 932.4,65.39999999999999 Z" fill="#ffffff"/><animate attributeName="opacity" values="0;1;0" dur="4.55s" begin="3.70s" repeatCount="indefinite"/></g><g opacity="0"><path d="M879.6,65.8 Q880.212,68.58800000000001 883,69.2 Q880.212,69.812 879.6,72.60000000000001 Q878.988,69.812 876.2,69.2 Q878.988,68.58800000000001 879.6,65.8 Z" fill="#FFF1C9"/><animate attributeName="opacity" values="0;1;0" dur="5.84s" begin="3.19s" repeatCount="indefinite"/></g><g opacity="0"><path d="M1077.7,93.60000000000001 Q1078.438,96.962 1081.8,97.7 Q1078.438,98.438 1077.7,101.8 Q1076.962,98.438 1073.6000000000001,97.7 Q1076.962,96.962 1077.7,93.60000000000001 Z" fill="#ffffff"/><animate attributeName="opacity" values="0;1;0" dur="5.63s" begin="0.91s" repeatCount="indefinite"/></g>
+</g>
+<path d="M23,1 H1177 A22,22 0 0 1 1199,23 V97 A22,22 0 0 1 1177,119 H23 A22,22 0 0 1 1,97 V23 A22,22 0 0 1 23,1 Z" stroke="url(#goldH)" stroke-opacity=".35" stroke-width="1.5"/>
+<path d="M23,1 H1177 A22,22 0 0 1 1199,23 V97 A22,22 0 0 1 1177,119 H23 A22,22 0 0 1 1,97 V23 A22,22 0 0 1 23,1 Z" pathLength="100" stroke="#F2C46D" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 94" fill="none">
+  <animate attributeName="stroke-dashoffset" values="100;0" dur="9s" begin="4.8999999999999995s" repeatCount="indefinite"/>
+</path>
+
+<g class="fi"><rect x="48" width="6" rx="3" fill="#F2C46D" y="65" height="10"><animate attributeName="height" values="10;30;14;10" dur="1s" repeatCount="indefinite"/><animate attributeName="y" values="65;45;61;65" dur="1s" repeatCount="indefinite"/></rect><rect x="57.5" width="6" rx="3" fill="#22E4FF" y="49" height="26"><animate attributeName="height" values="26;8;22;26" dur="1.13s" repeatCount="indefinite"/><animate attributeName="y" values="49;67;53;49" dur="1.13s" repeatCount="indefinite"/></rect><rect x="67" width="6" rx="3" fill="#F2C46D" y="59" height="16"><animate attributeName="height" values="16;28;10;16" dur="1.26s" repeatCount="indefinite"/><animate attributeName="y" values="59;47;65;59" dur="1.26s" repeatCount="indefinite"/></rect><rect x="76.5" width="6" rx="3" fill="#FF3D9A" y="45" height="30"><animate attributeName="height" values="30;12;24;30" dur="1.3900000000000001s" repeatCount="indefinite"/><animate attributeName="y" values="45;63;51;45" dur="1.3900000000000001s" repeatCount="indefinite"/></rect><rect x="86" width="6" rx="3" fill="#F2C46D" y="63" height="12"><animate attributeName="height" values="12;22;8;12" dur="1.52s" repeatCount="indefinite"/><animate attributeName="y" values="63;53;67;63" dur="1.52s" repeatCount="indefinite"/></rect></g>
+<line x1="112" y1="30" x2="112" y2="90" stroke="#F2C46D" stroke-opacity=".25"/>
+<text class="serif fu" x="132" y="80" font-size="56" font-style="italic" fill="#F2C46D" fill-opacity=".08" stroke="url(#gold)" stroke-width="1.2" style="animation-delay:.1s">07</text>
+<g class="fu" style="animation-delay:.25s">
+  <text class="sans" x="212" y="66" font-size="30" font-weight="800" letter-spacing="6" fill="#F6F1E7">GITHUB TELEMETRY</text>
+  <text class="sans" x="212" y="66" font-size="30" font-weight="800" letter-spacing="6" fill="url(#sh)">GITHUB TELEMETRY</text>
+  <text class="mono" x="214" y="94" font-size="13" fill="#A39E95"><tspan fill="#FF3D9A">//</tspan> live signals from the grid</text>
+</g>
+<g class="fi" style="animation-delay:.5s">
+  <text class="mono" x="1128" y="42" text-anchor="end" font-size="10.5" letter-spacing="3" fill="#6E6A64">SECTION 07 / 08</text>
+  <line x1="666" y1="62" x2="1118" y2="62" stroke="url(#ln)" stroke-width="1.2"/>
+  <ellipse cy="62" rx="34" ry="2.2" fill="url(#pulse)"><animate attributeName="cx" values="666;1110" dur="3.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.1;.85;1" dur="3.2s" repeatCount="indefinite"/></ellipse>
+  <rect x="1124" y="56" width="12" height="12" fill="#F2C46D" transform="rotate(45 1130 62)"><animateTransform attributeName="transform" type="rotate" from="45 1130 62" to="405 1130 62" dur="6s" repeatCount="indefinite"/></rect>
+</g>
+</svg>

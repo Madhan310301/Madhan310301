@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="236" height="60" viewBox="0 0 236 60" role="img" aria-label="GITHUB" fill="none">
+<title>GITHUB</title>
+<style>
+.sans{font-family:'Segoe UI','SF Pro Display',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Inter,Arial,sans-serif}
+.serif{font-family:'Playfair Display','Didot','Bodoni 72','Bodoni MT',Georgia,'Times New Roman',serif}
+.mono{font-family:'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'Courier New',monospace}
+.fu{opacity:0;animation:fu 1s cubic-bezier(.2,.8,.2,1) forwards}
+.fi{opacity:0;animation:fi 1.2s ease forwards}
+@keyframes fu{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fi{from{opacity:0}to{opacity:1}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.fu,.fi{opacity:1}}
+</style>
+
+<defs>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#FFF1C9"/>
+  <stop offset=".38" stop-color="#F2C46D"/>
+  <stop offset=".72" stop-color="#C8922E"/>
+  <stop offset="1" stop-color="#FFE3A3"/>
+</linearGradient>
+<linearGradient id="goldH" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#C8922E"/>
+  <stop offset=".5" stop-color="#FFF1C9"/>
+  <stop offset="1" stop-color="#C8922E"/>
+</linearGradient>
+<linearGradient id="holo" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#22E4FF"/>
+  <stop offset=".35" stop-color="#9B5CFF"/>
+  <stop offset=".7" stop-color="#FF3D9A"/>
+  <stop offset="1" stop-color="#F2C46D"/>
+</linearGradient>
+<linearGradient id="bs" gradientUnits="userSpaceOnUse" x1="-120" y1="0" x2="-20" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#FFF1C9" stop-opacity=".28"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+<animate attributeName="x1" values="-120;-120;236" keyTimes="0;.55;1" dur="4s" begin="1.0499999999999998s" repeatCount="indefinite"/><animate attributeName="x2" values="-20;-20;336" keyTimes="0;.55;1" dur="4s" begin="1.0499999999999998s" repeatCount="indefinite"/></linearGradient>
+</defs>
+<path d="M30,1.5 H206 A28.5,28.5 0 0 1 234.5,30 V30 A28.5,28.5 0 0 1 206,58.5 H30 A28.5,28.5 0 0 1 1.5,30 V30 A28.5,28.5 0 0 1 30,1.5 Z" fill="#0B0B10"/>
+<path d="M30,1.5 H206 A28.5,28.5 0 0 1 234.5,30 V30 A28.5,28.5 0 0 1 206,58.5 H30 A28.5,28.5 0 0 1 1.5,30 V30 A28.5,28.5 0 0 1 30,1.5 Z" fill="url(#bs)"/>
+<path d="M30,1.5 H206 A28.5,28.5 0 0 1 234.5,30 V30 A28.5,28.5 0 0 1 206,58.5 H30 A28.5,28.5 0 0 1 1.5,30 V30 A28.5,28.5 0 0 1 30,1.5 Z" stroke="url(#goldH)" stroke-width="1.6"/>
+<path d="M30,1.5 H206 A28.5,28.5 0 0 1 234.5,30 V30 A28.5,28.5 0 0 1 206,58.5 H30 A28.5,28.5 0 0 1 1.5,30 V30 A28.5,28.5 0 0 1 30,1.5 Z" pathLength="100" stroke="#FFF1C9" stroke-width="2" stroke-linecap="round" stroke-dasharray="10 90" fill="none">
+  <animate attributeName="stroke-dashoffset" values="100;0" dur="4s" begin="1.5s" repeatCount="indefinite"/>
+</path>
+<text class="mono" x="36" y="35" text-anchor="middle" font-size="15" font-weight="800" fill="#F2C46D">&lt;/&gt;</text>
+<text class="mono" x="60" y="35" font-size="14" font-weight="800" fill="#F6F1E7" textLength="63" lengthAdjust="spacing">GITHUB</text>
+<text class="sans" x="202" y="37" text-anchor="middle" font-size="20" font-weight="700" fill="#F2C46D">↗<animateTransform attributeName="transform" type="translate" values="0 0;3 -3;0 0" dur="1.6s" repeatCount="indefinite"/></text>
+</svg>

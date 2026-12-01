@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="Terminal: ➜ ~ whoami | Madhan Kumar T · AI/ML engineer · full-stack dev · IoT builder · Chennai | ➜ ~ cat now.yaml | learning:   [agentic AI, RAG, reasoning models, contrastive learning] | levelling:  [system design at scale, product strategy, startup scaling] | building:   [portfolio v2 (Next.js + R3F), scalable AI systems] | exploring:  [TinyML on ESP32, LLM evals, Supabase RLS + JWT auth] | open_to:    [internships, freelance, paid projects, startup roles] | ➜ ~ " fill="none">
+<title>Terminal: ➜ ~ whoami | Madhan Kumar T · AI/ML engineer · full-stack dev · IoT builder · Chennai | ➜ ~ cat now.yaml | learning:   [agentic AI, RAG, reasoning models, contrastive learning] | levelling:  [system design at scale, product strategy, startup scaling] | building:   [portfolio v2 (Next.js + R3F), scalable AI systems] | exploring:  [TinyML on ESP32, LLM evals, Supabase RLS + JWT auth] | open_to:    [internships, freelance, paid projects, startup roles] | ➜ ~ </title>
+<style>
+.sans{font-family:'Segoe UI','SF Pro Display',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Inter,Arial,sans-serif}
+.serif{font-family:'Playfair Display','Didot','Bodoni 72','Bodoni MT',Georgia,'Times New Roman',serif}
+.mono{font-family:'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'Courier New',monospace}
+.fu{opacity:0;animation:fu 1s cubic-bezier(.2,.8,.2,1) forwards}
+.fi{opacity:0;animation:fi 1.2s ease forwards}
+@keyframes fu{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fi{from{opacity:0}to{opacity:1}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.fu,.fi{opacity:1}}
+</style>
+
+<defs>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#FFF1C9"/>
+  <stop offset=".38" stop-color="#F2C46D"/>
+  <stop offset=".72" stop-color="#C8922E"/>
+  <stop offset="1" stop-color="#FFE3A3"/>
+</linearGradient>
+<linearGradient id="goldH" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#C8922E"/>
+  <stop offset=".5" stop-color="#FFF1C9"/>
+  <stop offset="1" stop-color="#C8922E"/>
+</linearGradient>
+<linearGradient id="holo" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#22E4FF"/>
+  <stop offset=".35" stop-color="#9B5CFF"/>
+  <stop offset=".7" stop-color="#FF3D9A"/>
+  <stop offset="1" stop-color="#F2C46D"/>
+</linearGradient><clipPath id="l0"><rect x="42" y="77" height="34" width="0"><animate attributeName="width" values="0;0;132;132;0;0" keyTimes="0;0.0273;0.0727;0.965;0.975;1" dur="22s" repeatCount="indefinite"/></rect></clipPath><clipPath id="l1"><rect x="42" y="111" height="34" width="0"><animate attributeName="width" values="0;0;764.4;764.4;0;0" keyTimes="0;0.0864;0.1;0.965;0.975;1" dur="22s" repeatCount="indefinite"/></rect></clipPath><clipPath id="l2"><rect x="42" y="145" height="34" width="0"><animate attributeName="width" values="0;0;193.2;193.2;0;0" keyTimes="0;0.1273;0.1773;0.965;0.975;1" dur="22s" repeatCount="indefinite"/></rect></clipPath><clipPath id="l3"><rect x="42" y="179" height="34" width="0"><animate attributeName="width" values="0;0;733.8;733.8;0;0" keyTimes="0;0.1909;0.2045;0.965;0.975;1" dur="22s" repeatCount="indefinite"/></rect></clipPath><clipPath id="l4"><rect x="42" y="213" height="34" width="0"><animate attributeName="width" values="0;0;754.2;754.2;0;0" keyTimes="0;0.2068;0.2205;0.965;0.975;1" dur="22s" repeatCount="indefinite"/></rect></clipPath><clipPath id="l5"><rect x="42" y="247" height="34" width="0"><animate attributeName="width" values="0;0;672.6;672.6;0;0" keyTimes="0;0.2227;0.2364;0.965;0.975;1" dur="22s" repeatCount="indefinite"/></rect></clipPath><clipPath id="l6"><rect x="42" y="281" height="34" width="0"><animate attributeName="width" values="0;0;693;693;0;0" keyTimes="0;0.2386;0.2523;0.965;0.975;1" dur="22s" repeatCount="indefinite"/></rect></clipPath><clipPath id="l7"><rect x="42" y="315" height="34" width="0"><animate attributeName="width" values="0;0;703.2;703.2;0;0" keyTimes="0;0.2545;0.2682;0.965;0.975;1" dur="22s" repeatCount="indefinite"/></rect></clipPath><clipPath id="l8"><rect x="42" y="349" height="34" width="0"><animate attributeName="width" values="0;0;70.8;70.8;0;0" keyTimes="0;0.2864;0.2909;0.965;0.975;1" dur="22s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="wf"><path d="M21,1 H1179 A20,20 0 0 1 1199,21 V399 A20,20 0 0 1 1179,419 H21 A20,20 0 0 1 1,399 V21 A20,20 0 0 1 21,1 Z"/></clipPath>
+<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#fff" fill-opacity=".025"/></pattern>
+<radialGradient id="tg" cx=".85" cy="0" r="1"><stop offset="0" stop-color="#9B5CFF" stop-opacity=".18"/><stop offset=".6" stop-color="#9B5CFF" stop-opacity="0"/></radialGradient>
+</defs>
+<g clip-path="url(#wf)">
+  <rect width="1200" height="420" fill="#0B0B10"/>
+  <rect width="1200" height="420" fill="url(#tg)"/>
+  <rect width="1200" height="420" fill="url(#scan)"/>
+  <rect width="1200" height="46" fill="#111118"/>
+  <line x1="0" y1="46" x2="1200" y2="46" stroke="#F2C46D" stroke-opacity=".2"/>
+</g>
+<path d="M21,1 H1179 A20,20 0 0 1 1199,21 V399 A20,20 0 0 1 1179,419 H21 A20,20 0 0 1 1,399 V21 A20,20 0 0 1 21,1 Z" stroke="url(#goldH)" stroke-opacity=".4" stroke-width="1.4"/>
+<path d="M21,1 H1179 A20,20 0 0 1 1199,21 V399 A20,20 0 0 1 1179,419 H21 A20,20 0 0 1 1,399 V21 A20,20 0 0 1 21,1 Z" pathLength="100" stroke="#22E4FF" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 94" fill="none">
+  <animate attributeName="stroke-dashoffset" values="100;0" dur="10s" begin="0s" repeatCount="indefinite"/>
+</path>
+<circle cx="28" cy="23" r="6.5" fill="#FF3D9A"/><circle cx="50" cy="23" r="6.5" fill="#F2C46D"/><circle cx="72" cy="23" r="6.5" fill="#22E4FF"/>
+<text class="mono" x="600" y="28" text-anchor="middle" font-size="12.5" fill="#A39E95">madhan@lab <tspan fill="#6E6A64">—</tspan> ~/now <tspan fill="#6E6A64">—</tspan> zsh</text>
+<text class="mono" x="1172" y="28" text-anchor="end" font-size="11" fill="#7CFFB2">● LIVE<animate attributeName="opacity" values="1;.3;1" dur="1.4s" repeatCount="indefinite"/></text>
+<text class="mono" x="44" y="96" font-size="17" textLength="102" lengthAdjust="spacing" clip-path="url(#l0)"><tspan fill="#F2C46D" font-weight="800">➜ </tspan><tspan fill="#22E4FF" font-weight="800">~ </tspan><tspan fill="#F6F1E7" font-weight="800">whoami</tspan></text><text class="mono" x="44" y="130" font-size="17" textLength="734.4" lengthAdjust="spacing" clip-path="url(#l1)"><tspan fill="#A39E95">Madhan Kumar T · AI/ML engineer · full-stack dev · IoT builder · Chennai</tspan></text><text class="mono" x="44" y="164" font-size="17" textLength="163.2" lengthAdjust="spacing" clip-path="url(#l2)"><tspan fill="#F2C46D" font-weight="800">➜ </tspan><tspan fill="#22E4FF" font-weight="800">~ </tspan><tspan fill="#F6F1E7" font-weight="800">cat now.yaml</tspan></text><text class="mono" x="44" y="198" font-size="17" textLength="703.8" lengthAdjust="spacing" clip-path="url(#l3)"><tspan fill="#22E4FF" font-weight="800">learning:   </tspan><tspan fill="#FF3D9A" font-weight="800">[</tspan><tspan fill="#F6F1E7">agentic AI, RAG, reasoning models, contrastive learning</tspan><tspan fill="#FF3D9A" font-weight="800">]</tspan></text><text class="mono" x="44" y="232" font-size="17" textLength="724.2" lengthAdjust="spacing" clip-path="url(#l4)"><tspan fill="#22E4FF" font-weight="800">levelling:  </tspan><tspan fill="#FF3D9A" font-weight="800">[</tspan><tspan fill="#F6F1E7">system design at scale, product strategy, startup scaling</tspan><tspan fill="#FF3D9A" font-weight="800">]</tspan></text><text class="mono" x="44" y="266" font-size="17" textLength="642.6" lengthAdjust="spacing" clip-path="url(#l5)"><tspan fill="#22E4FF" font-weight="800">building:   </tspan><tspan fill="#FF3D9A" font-weight="800">[</tspan><tspan fill="#F6F1E7">portfolio v2 (Next.js + R3F), scalable AI systems</tspan><tspan fill="#FF3D9A" font-weight="800">]</tspan></text><text class="mono" x="44" y="300" font-size="17" textLength="663" lengthAdjust="spacing" clip-path="url(#l6)"><tspan fill="#22E4FF" font-weight="800">exploring:  </tspan><tspan fill="#FF3D9A" font-weight="800">[</tspan><tspan fill="#F6F1E7">TinyML on ESP32, LLM evals, Supabase RLS + JWT auth</tspan><tspan fill="#FF3D9A" font-weight="800">]</tspan></text><text class="mono" x="44" y="334" font-size="17" textLength="673.2" lengthAdjust="spacing" clip-path="url(#l7)"><tspan fill="#22E4FF" font-weight="800">open_to:    </tspan><tspan fill="#FF3D9A" font-weight="800">[</tspan><tspan fill="#F6F1E7">internships, freelance, paid projects, startup roles</tspan><tspan fill="#FF3D9A" font-weight="800">]</tspan></text><text class="mono" x="44" y="368" font-size="17" textLength="40.8" lengthAdjust="spacing" clip-path="url(#l8)"><tspan fill="#F2C46D" font-weight="800">➜ </tspan><tspan fill="#22E4FF" font-weight="800">~ </tspan></text><g opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.2909;.965" dur="22s" calcMode="discrete" repeatCount="indefinite"/>
+<rect x="88.8" y="353" width="10.2" height="19" fill="#F2C46D"><animate attributeName="opacity" values="1;0" dur="1s" calcMode="discrete" repeatCount="indefinite"/></rect></g>
+</svg>

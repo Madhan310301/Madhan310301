@@ -27,14 +27,16 @@ jobs:
           UTC_OFFSET: 5.5
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      - name: Prevent email text overlap on profile details cards
+      - name: Fix email overlap and apply the README gold palette
         run: |
           git pull origin main
           find profile-summary-card-output -name "0-profile-details.svg" -exec sed -i 's/font-size: 14px;">madhankumartbharathuniv@gmail.com<\/text>/font-size: 11px;" textLength="190" lengthAdjust="spacingAndGlyphs">madhankumartbharathuniv@gmail.com<\/text>/g' {} +
+          # The README uses the great_gatsby cards; recolor them from orange to champagne gold.
+          sed -i -e 's/#ffa726/#F2C46D/gI' -e 's/#ffd95b/#E9DFC9/gI' -e 's/#ffb74d/#FFE3A3/gI' -e 's/#000000/#0B0B10/g' profile-summary-card-output/great_gatsby/*.svg
           if [ -n "$(git status --porcelain)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add profile-summary-card-output/
-            git commit -m "Fix email text overlap in profile details cards"
+            git commit -m "Post-process profile summary cards"
             git push origin main
           fi
